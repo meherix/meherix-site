@@ -768,20 +768,19 @@
           </ul>
         </div>
 
-        <!-- SaaS -->
         <div class="footer-col">
-          <h4>SaaS (B2C)</h4>
+          <h4>Services</h4>
           <ul>
-            <li><a href="https://ling-school.meherix.com/">Ling-School - AI-powered personalized tutoring platform</a></li>
-            <li><a href="https://grocescan.meherix.com/">GroceScan-Predict Freshness. Prevent Waste.</a></li>
+            <li><a href="index.html#services">IT Support &amp; Infrastructure</a></li>
+            <li><a href="index.html#services">Data, AI &amp; ML</a></li>
+            <li><a href="index.html#services">Physical AI &amp; Automation</a></li>
           </ul>
         </div>
 
-        <!-- PaaS -->
         <div class="footer-col">
-          <h4>SaaS (B2B)</h4>
+          <h4>Product</h4>
           <ul>
-            <li><a href="https://mixx.meherix.com/">mixx - Kitchen Intelligent Dashboard</a></li>
+            <li><a href="https://nordicsupport.meherix.com/">NordicSupport AI</a></li>
           </ul>
         </div>
       </div>
@@ -805,94 +804,19 @@
   </script>
 
   <script>
-    /* ------------------ Sample Data ------------------ */
     const RUNNING = [
       {
-        id: 'mixx',
-        title: 'mixx — Buffet Waste and Sales deamnd Forecast',
-        category: 'Platform as a Service (PaaS)',
-        owner: 'Joint',
-        tags: ['XGBoost', 'Time Series', 'Azure Functions', 'Power BI Embedded'],
-        progress: 72,
-        summary: 'Daily meal demand prediction with prep-size recommendations and waste tracking.',
-        started: '2025',
-        link: 'https://mixx.meherix.com/',
-        milestones: [
-          { t: 'POS + Inventory ingestion to Fabric/Lakehouse', done: true },
-          { t: 'Forecasting engine (XGBoost + SARIMAX hybrid)', done: true },
-          { t: 'Azure Function API for daily predictions', done: false },
-          { t: 'Power BI Embedded dashboard + RLS multi-tenant', done: false }
-        ]
-      },
-      {
-        id: 'grocescan',
-        title: 'grocescan — Scan your perishable & packaged food or cosmetics.',
-        category: 'Softaware as a Service (SaaS)',
+        id: 'nordicsupport-ai',
+        title: 'NordicSupport AI',
+        category: 'AI Helpdesk & Automation',
         owner: 'MEHErix',
-        tags: ['GCP', 'Auth (B2C)', 'Firestore/SQL', 'Vertex AI'],
-        progress: 46,
-        summary: 'Scan the Perishable & Packaged Goods, See the storage time and temperature, also health impact.',
-        started: '2025',
-        link: 'https://grocescan.meherix.com/',
-        milestones: [
-          { t: 'MVP UX: login, household profile & scan screens', done: true },
-          { t: 'Barcode / image scan pipeline to Firestore & SQL', done: true },
-          { t: 'Vertex AI models for shelf life & storage guidance', done: false },
-          { t: 'Health impact insights & personalized suggestions', done: false }
-        ]
-      },
-      {
-        id: 'ling-school',
-        title: 'Ling-School — AI-powered personalized tutoring platform',
-        category: 'Softaware as a Service (SaaS)',
-        owner: 'MEHErix',
-        tags: ['GCP', 'Auth (B2C)', 'Firestore/SQL', 'Flutter'],
-        progress: 30,
-        summary: 'Ling-School is an AI-powered personalized tutoring platform for Bangladeshi students (Class 6–12). Learn NCTB English smarter, not harder. It is your simple AI co-pilot and progress dashboard. Practice NCTB English books, ask questions in natural language, and always know what to study next.',
-        started: '2025',
-        link: 'https://ling-school.meherix.com/',
-        milestones: [
-          { t: 'MVP UX: class → subject → chapter → lesson flows', done: true },
-          { t: 'AI Tutor for chapter-level Q&A', done: true },
-          { t: 'Auth (B2C) + role profiles (student, parent)', done: false },
-          { t: 'Progress Dashboard & analytics engine', done: false },
-          { t: 'Payment system + subscription plans', done: false }
-        ]
+        tags: ['AI Helpdesk', 'Automation', 'Private & GDPR'],
+        summary: 'A private, GDPR-aligned AI helpdesk and automation copilot for companies.',
+        link: 'https://nordicsupport.meherix.com/'
       }
     ];
 
-    const UPCOMING = [
-      {
-        id: 'rixserve-expansion',
-        title: 'RixServe City Expansion (Espoo & Vantaa)',
-        category: 'Platform as a Service (PaaS)',
-        owner: 'Client',
-        eta: '2026-Q2',
-        tags: ['Fabric', 'PowerBI', 'Azure', 'Real-time'],
-        roadmap: [
-          { t: 'Workspace-per-tenant setup' },
-          { t: 'Unified schema + ingestion' },
-          { t: 'Embedded dashboards roll-out' }
-        ],
-        notes: 'Share the models to the Hotel, Institutional and Office buffet restaurants.'
-      },
-      {
-        id: 'edge-ai',
-        title: 'Edge-AI: Food Waste Detection (Kitchen Cam)',
-        category: 'Vision/Edge',
-        owner: 'MEHErix',
-        eta: '2026-Q3',
-        tags: ['Edge AI', 'OpenCV', 'Real-time', 'Azure IoT'],
-        roadmap: [
-          { t: 'Disposal bin monitoring' },
-          { t: 'Detection & Identification' },
-          { t: 'Measurement, Classification, & Data Analysis' },
-          { t: 'Edge pipeline + cloud eventing' },
-          { t: 'Kitchen validation & calibration' }
-        ],
-        notes: 'AI-powered camera systems to automatically detect and analyze restaurant food waste'
-      }
-    ];
+    const UPCOMING = [];
 
     const $ = s => document.querySelector(s);
     const el = (t, cls) => { const n = document.createElement(t); if (cls) n.className = cls; return n; };
@@ -907,13 +831,12 @@
       const head = el('div', 'card-head');
       const left = el('div');
       const title = el('h3', 'title'); title.textContent = p.title;
-      const meta = el('div', 'meta'); meta.textContent = `${p.category} • ${p.owner} • since ${p.started}`;
+      const meta = el('div', 'meta'); meta.textContent = `${p.category} • ${p.owner}`;
       left.append(title, meta);
 
       const actions = el('div', 'row');
-      const more = el('button', 'btn ghost'); more.textContent = 'Details'; more.setAttribute('aria-expanded', 'false');
       const open = el('a', 'btn primary'); open.textContent = 'Open'; open.href = p.link || '#';
-      actions.append(more, open);
+      actions.append(open);
       head.append(left, actions);
 
       const chips = el('div', 'chips');
@@ -921,21 +844,7 @@
 
       const summary = el('p', 'small'); summary.textContent = p.summary;
 
-      const progress = el('div', 'progress'); const bar = el('div', 'bar'); progress.append(bar);
-      setTimeout(() => animateBar(bar, p.progress), 60);
-
-      const drawer = el('div', 'drawer');
-      const ul = el('ul'); ul.style.margin = '6px 0 0';
-      p.milestones.forEach(m => { const li = el('li'); li.textContent = (m.done ? '✅ ' : '⬜ ') + m.t; ul.appendChild(li); });
-      drawer.append(ul);
-
-      more.addEventListener('click', () => {
-        const is = drawer.classList.toggle('open');
-        more.setAttribute('aria-expanded', String(is));
-        more.textContent = is ? 'Hide' : 'Details';
-      });
-
-      card.append(head, chips, summary, progress, drawer);
+      card.append(head, chips, summary);
       return card;
     }
 
@@ -988,7 +897,7 @@
     function renderList(sel, nodes) {
       const root = document.querySelector(sel); root.innerHTML = '';
       if (!nodes.length) {
-        const empty = el('div', 'card'); empty.innerHTML = '<p class="small">No projects match your filters.</p>';
+        const empty = el('div', 'card'); empty.innerHTML = '<p class="small">No projects announced for this section yet.</p>';
         root.appendChild(empty); return;
       }
       nodes.forEach(n => root.appendChild(n));

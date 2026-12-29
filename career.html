@@ -825,7 +825,7 @@
         <div class="wrap grid-hero">
             <div class="reveal">
                 <span class="tag">Join the Team</span>
-                <h1>Build ethical AI that reduces waste and powers smarter decisions.</h1>
+                <h1>Build ethical AI that powers smarter decisions.</h1>
                 <p class="lead">We’re a Finland-based AI & Data company. Small team, big impact. Ownership, autonomy,
                     and a product you can be proud of.</p>
                 <a class="btn primary" href="#open-roles">See open roles</a>
@@ -841,60 +841,9 @@
 
     <section id="open-roles" class="section">
         <div class="wrap">
-            <h2 class="section-title">Open roles ...[N.B. The hiring process is currently unavailable.]</h2>
-            <p class="mute" style="margin-bottom: 2rem;">Search and filter. We hire for talent and potential — if you
-                don’t tick every box, apply
-                anyway.</p>
-
-            <!-- Filters -->
-            <div class="filters reveal" role="region" aria-label="Job filters">
-                <div class="filter-row">
-                    <div>
-                        <label for="q">Search</label>
-                        <input id="q" type="search" placeholder="Search roles, e.g., data, dashboard, Python">
-                    </div>
-                    <div>
-                        <label for="team">Team</label>
-                        <select id="team">
-                            <option value="">All teams</option>
-                            <option>Data Science</option>
-                            <option>Engineering</option>
-                            <option>Product</option>
-                            <option>Design</option>
-                            <option>Business</option>
-                        </select>
-                    </div>
-                    <div>
-                        <label for="loc">Location</label>
-                        <select id="loc">
-                            <option value="">Any</option>
-                            <option>Helsinki (Hybrid)</option>
-                            <option>Vantaa (On-site)</option>
-                            <option>Remote (EU)</option>
-                        </select>
-                    </div>
-                    <div>
-                        <label for="type">Type</label>
-                        <select id="type">
-                            <option value="">Any</option>
-                            <option>Full-time</option>
-                            <option>Internship</option>
-                            <option>Part-time</option>
-                            <option>Thesis</option>
-                        </select>
-                    </div>
-                    <div>
-                        <label for="sort">Sort</label>
-                        <select id="sort">
-                            <option value="new">Newest</option>
-                            <option value="az">A → Z</option>
-                        </select>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Roles -->
-            <div id="roles" class="roles"></div>
+            <h2 class="section-title">Open roles</h2>
+            <p class="mute" style="margin-bottom: 2rem;">We have no open vacancies at the moment. You can send an open application for future opportunities.</p>
+            <a class="btn primary" href="mailto:careers@meherix.com?subject=Open%20application">Send open application</a>
         </div>
     </section>
 
@@ -913,7 +862,7 @@
                 </div>
                 <div class="benefit reveal">
                     <h3>Impact & Ownership</h3>
-                    <p>Shipped work touches real kitchens, reduces waste, and saves costs.</p>
+                    <p>Build reliable systems that improve how teams work.</p>
                 </div>
             </div>
         </div>
@@ -949,7 +898,7 @@
                 </div>
                 <div class="t-item reveal">
                     <h4>Quarter 1</h4>
-                    <p>Lead an initiative that reduces waste at a pilot restaurant.</p>
+                    <p>Contribute to an initiative that improves operational reliability or efficiency.</p>
                 </div>
             </div>
         </div>
@@ -1057,23 +1006,20 @@
                     </ul>
                 </div>
 
-                <!-- SaaS -->
                 <div class="footer-col">
-                    <h4>SaaS (B2C)</h4>
-                    <ul>
-                        <li><a href="https://ling-school.meherix.com/">Ling-School - AI-powered personalized tutoring
-                                platform</a></li>
-                        <li><a href="https://grocescan.meherix.com/">grocescan-Predict Freshness. Prevent Waste.</a>
-                        </li>
-                    </ul>
+                  <h4>Services</h4>
+                  <ul>
+                    <li><a href="index.html#services">IT Support &amp; Infrastructure</a></li>
+                    <li><a href="index.html#services">Data, AI &amp; ML</a></li>
+                    <li><a href="index.html#services">Physical AI &amp; Automation</a></li>
+                  </ul>
                 </div>
 
-                <!-- PaaS -->
                 <div class="footer-col">
-                    <h4>SaaS (B2B)</h4>
-                    <ul>
-                        <li><a href="https://mixx.meherix.com/">mixx - Kitchen Intelligent Dashboard</a></li>
-                    </ul>
+                  <h4>Product</h4>
+                  <ul>
+                    <li><a href="https://nordicsupport.meherix.com/">NordicSupport AI</a></li>
+                  </ul>
                 </div>
             </div>
             <hr class="footer-sep" />
@@ -1089,180 +1035,6 @@
     </footer>
 
     <script>
-        /* ---------- Sample roles data (edit this to your needs) ---------- */
-        const JOBS = [{
-            id: 'ds-ml', title: 'Data Scientist (Forecasting & Causal)',
-            team: 'Data Science', location: 'Helsinki (Hybrid)', type: 'Full-time', posted: '2025-11-01',
-            tags: ['Python', 'Time series', 'Fabric', 'Azure ML'],
-            intro: 'Own demand forecasting that powers daily prep suggestions for kitchens.',
-            about: ['Build & evaluate forecasting models (Prophet, XGBoost, SARIMAX).',
-                'Design experiments to measure waste reduction and cost savings.',
-                'Ship explainable insights to dashboards (Power BI Embedded).'
-            ],
-            must: ['3+ yrs in ML/DS',
-                'Strong SQL + Python',
-                'Forecasting experience'],
-            nice: ['Causal inference',
-                'MLOps on Azure',
-                'Power BI / DAX'],
-            apply: 'careers@meherix.com'
-        },
-        {
-            id: 'de-fabric', title: 'Data Engineer (Fabric/Lakehouse)',
-            team: 'Engineering', location: 'Remote (EU)', type: 'Full-time', posted: '2025-10-25',
-            tags: ['Fabric', 'Delta', 'Pipelines', 'SQL'],
-            intro: 'Build reliable data pipelines from POS & inventory to the lakehouse.',
-            about: ['Model curated tables for reporting & ML features.',
-                'Automate ingestion, validation, and lineage.',
-                'Harden security with RBAC and workspace-per-tenant.'
-            ],
-            must: ['2+ years data engineering', 'SQL + Python or PySpark', 'ETL/ELT best practices'],
-            nice: ['Azure DevOps', 'APIM', 'Cost optimization'],
-            apply: 'careers@meherix.com'
-        },
-        {
-            id: 'pm', title: 'Product Manager (Dashboards)',
-            team: 'Product', location: 'Vantaa (On-site)', type: 'Full-time', posted: '2025-10-18',
-            tags: ['Discovery', 'Power BI', 'Stakeholders'],
-            intro: 'Own the restaurant dashboard experience end-to-end.',
-            about: ['Talk to managers & chefs, turn needs into clear roadmap.',
-                'Define success metrics and run lean experiments.',
-                'Coordinate design, data, and engineering for quality delivery.'
-            ],
-            must: ['Strong discovery chops', 'Excellent writing & prioritization'],
-            nice: ['BI tooling', 'Foodtech experience'],
-            apply: 'careers@meherix.com'
-        },
-        {
-            id: 'ux', title: 'Product Designer (UX/UI)',
-            team: 'Design', location: 'Remote (EU)', type: 'Part-time', posted: '2025-10-10',
-            tags: ['Figma', 'Design systems', 'Accessibility'],
-            intro: 'Design beautiful, accessible interfaces for kitchen analytics.',
-            about: ['Craft flows and components that scale across web + mobile.',
-                'Run usability tests with real users.',
-                'Collaborate closely with PM and DS.'
-            ],
-            must: ['Figma proficiency', 'Strong portfolio'],
-            nice: ['Charts/BI experience', 'Motion micro-interactions'],
-            apply: 'careers@meherix.com'
-        },
-        {
-            id: 'intern', title: 'AI Intern (Thesis/Internship)',
-            team: 'Business', location: 'Helsinki (Hybrid)', type: 'Thesis', posted: '2025-09-28',
-            tags: ['Python', 'Experimentation', 'Documentation'],
-            intro: 'Help prototype menu-level waste prediction for buffet restaurants.',
-            about: ['Explore features from POS, calendar, weather.',
-                'Benchmark baselines and write clear notes.',
-                'Present results to the team.'
-            ],
-            must: ['Python basics', 'Curiosity & grit'],
-            nice: ['Forecasting', 'Power BI', 'Fabric'],
-            apply: 'careers@meherix.com'
-        }
-        ];
-
-        /* ---------- Helpers ---------- */
-        const $ = s => document.querySelector(s);
-
-        const el = (t, cls) => {
-            const n = document.createElement(t);
-            if (cls) n.className = cls;
-            return n;
-        };
-        const byId = id => document.getElementById(id);
-
-        /* Render roles list */
-        function renderRoles(list) {
-            const box = byId('roles');
-            box.innerHTML = '';
-
-            if (!list.length) {
-                const empty = el('div', 'card');
-                empty.innerHTML = '<p class="small">No roles match your filters. Try clearing search or choosing a different team/location.</p>';
-                box.appendChild(empty);
-                return;
-            }
-
-            list.forEach(job => {
-                const card = el('article', 'card reveal'); card.setAttribute('data-id', job.id);
-                // head
-                const head = el('div', 'card-head');
-                const left = el('div'); const right = el('div', 'row');
-                const h = el('h3', 'role-title'); h.textContent = job.title;
-
-                const meta = el('div', 'meta');
-                meta.textContent = `${job.team} • ${job.location} • ${job.type}`;
-                left.append(h, meta);
-
-                const moreBtn = el('button', 'btn ghost'); moreBtn.textContent = 'Details';
-                moreBtn.setAttribute('aria-expanded', 'false');
-                const applyBtn = el('a', 'btn primary'); applyBtn.textContent = 'Apply';
-
-                applyBtn.href = `mailto:${job.apply}?subject=Application%3A%20${encodeURIComponent(job.title)}`;
-                right.append(moreBtn, applyBtn);
-                head.append(left, right);
-
-                // chips
-                const chips = el('div', 'chips');
-
-                job.tags.forEach(t => {
-                    const c = el('span', 'chip'); c.textContent = t; chips.appendChild(c);
-                });
-
-                // drawer
-                const drawer = el('div', 'drawer');
-                drawer.id = `drawer-${job.id}`;
-                const intro = el('p', 'small'); intro.textContent = job.intro;
-
-                const mkList = (title, items) => {
-                    const w = el('div'); const th = el('p', 'small');
-                    th.innerHTML = `<strong>${title}</strong>`;
-                    const ul = el('ul'); ul.style.margin = '6px 0 10px';
-
-                    items.forEach(i => {
-                        const li = el('li'); li.textContent = i; ul.appendChild(li);
-                    });
-                    w.append(th, ul); return w;
-                };
-
-                drawer.append(intro, mkList('What you’ll do', job.about), mkList('Must have', job.must), mkList('Nice to have', job.nice));
-
-                // toggle handler
-                moreBtn.addEventListener('click', () => {
-                    const open = drawer.classList.toggle('open');
-                    moreBtn.setAttribute('aria-expanded', String(open));
-                    moreBtn.textContent = open ? 'Hide' : 'Details';
-                });
-
-                card.append(head, chips, drawer);
-                box.appendChild(card);
-            });
-            // reveal animation
-            document.querySelectorAll('.reveal').forEach(x => observer.observe(x));
-        }
-
-        /* Filter / sort logic */
-        function applyFilters() {
-            const q = byId('q').value.toLowerCase().trim();
-            const team = byId('team').value;
-            const loc = byId('loc').value;
-            const type = byId('type').value;
-            const sort = byId('sort').value;
-
-            let res = JOBS.filter(j => {
-                const text = (j.title + ' ' + j.team + ' ' + j.location + ' ' + j.type + ' ' + j.tags.join(' ') + ' ' + j.intro).toLowerCase();
-                const okQ = !q || text.includes(q);
-                const okTeam = !team || j.team === team;
-                const okLoc = !loc || j.location === loc;
-                const okType = !type || j.type === type;
-                return okQ && okTeam && okLoc && okType;
-            });
-
-            if (sort === 'az') res.sort((a, b) => a.title.localeCompare(b.title));
-            else res.sort((a, b) => new Date(b.posted) - new Date(a.posted));
-
-            renderRoles(res);
-        }
 
         /* Reveal on scroll */
         const observer = new IntersectionObserver(entries => {
@@ -1275,10 +1047,8 @@
             threshold: .16
         });
 
-        /* Init */
-        ['q', 'team', 'loc', 'type', 'sort'].forEach(id => byId(id).addEventListener('input', applyFilters));
         document.getElementById('y').textContent = new Date().getFullYear();
-        applyFilters();
+        document.querySelectorAll('.reveal').forEach(x => observer.observe(x));
     </script>
 
     <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.9.3/tsparticles.bundle.min.js"></script>
