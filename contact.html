@@ -326,13 +326,24 @@
             color: #111827;
         }
 
-        .contact-tags li span {
-            margin-right: 6px;
+        .contact-tags li {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            line-height: 1.5;
         }
 
-        .contact-tags li span:first-child {
-            color: #2563eb;
-            text-shadow: 0 2px 5px rgba(37, 99, 235, 0.3);
+        .contact-tag-icon {
+            flex: 0 0 20px;
+            width: 20px;
+            height: 20px;
+            margin-top: 1px;
+            color: #1e40af;
+        }
+
+        .contact-tags li span {
+            min-width: 0;
+            overflow-wrap: anywhere;
         }
 
         .contact-card {
@@ -504,24 +515,25 @@
             <div class="contact-shell">
                 <!-- LEFT SIDE: TEXT -->
                 <div class="contact-intro">
-                    <h1 data-translate-key="contactTitle">Let’s Talk About Your Next Data Project</h1>
-                    <p data-translate-key="contactSubhead">
-                        Tell us a bit about your use case and we’ll come back with ideas – not spam.
-                        We usually reply within one business day.
-                    </p>
+                    <h1 data-translate-key="contactTitle">Let's Discuss Your Next IT Project</h1>
+                    <p data-translate-key="contactSubhead">Secure, reliable and scalable technology solutions for businesses.</p>
 
                     <ul class="contact-tags">
                         <li>
-                            <span>✨</span>
-                            <span data-translate-key="tag1">AI, data &amp; machine learning solutions</span>
+                            <svg class="contact-tag-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 14v-3a9 9 0 0 1 18 0v3"/><path d="M3 13h3a2 2 0 0 1 2 2v3H5a2 2 0 0 1-2-2v-3Zm18 0h-3a2 2 0 0 0-2 2v3h3a2 2 0 0 0 2-2v-3ZM18 18v1a2 2 0 0 1-2 2h-4"/></svg>
+                            <span data-translate-key="tag1">IT Support &amp; Managed IT Services</span>
                         </li>
                         <li>
-                            <span>✨</span>
-                            <span data-translate-key="tag2">IT support &amp; cloud infrastructure</span>
+                            <svg class="contact-tag-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="9" y="2" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/><path d="M12 8v5M5 16v-3h14v3"/></svg>
+                            <span data-translate-key="tag2">Network Engineering &amp; Infrastructure</span>
                         </li>
                         <li>
-                            <span>✨</span>
-                            <span data-translate-key="tag3">Intelligent dashboards &amp; automation</span>
+                            <svg class="contact-tag-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 16.2A4.5 4.5 0 0 0 19 7.3 7 7 0 0 0 5.5 9 4 4 0 0 0 6 17h14"/></svg>
+                            <span data-translate-key="tag3">Cloud Infrastructure &amp; Management</span>
+                        </li>
+                        <li>
+                            <svg class="contact-tag-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg>
+                            <span data-translate-key="tag4">Cybersecurity &amp; Network Security</span>
                         </li>
                     </ul>
                 </div>
@@ -834,11 +846,12 @@
                 navAbout: "About",
                 navServices: "Services",
                 navProjects: "Projects",
-                contactTitle: "Let’s Talk About Your Next Data Project",
-                contactSubhead: "Tell us a bit about your use case and we’ll come back with ideas – not spam. We usually reply within one business day.",
-                tag1: "<span>✨</span>AI, data & machine learning solutions",
-                tag2: "<span>✨</span>IT support & cloud infrastructure",
-                tag3: "<span>✨</span>Intelligent dashboards & automation",
+                contactTitle: "Let's Discuss Your Next IT Project",
+                contactSubhead: "Secure, reliable and scalable technology solutions for businesses.",
+                tag1: "IT Support & Managed IT Services",
+                tag2: "Network Engineering & Infrastructure",
+                tag3: "Cloud Infrastructure & Management",
+                tag4: "Cybersecurity & Network Security",
                 formTitle: "Contact MEHErix",
                 formRequired: "Fields marked * are required.",
                 formName: "Full name *",
@@ -865,11 +878,12 @@
                 navAbout: "Tietoja",
                 navServices: "Palvelut",
                 navProjects: "Projektit",
-                contactTitle: "Keskustellaan seuraavasta dataprojektistasi",
-                contactSubhead: "Kerro meille hieman käyttökohteestasi, niin palaamme ideoilla – emme roskapostilla. Vastaamme yleensä yhden arkipäivän kuluessa.",
-                tag1: "<span>✨</span>Tekoäly-, data- ja koneoppimisratkaisut",
-                tag2: "<span>✨</span>IT-tuki ja pilvi-infrastruktuuri",
-                tag3: "<span>✨</span>Älykkäät koontinäytöt ja automaatio",
+                contactTitle: "Keskustellaan seuraavasta IT-projektistasi",
+                contactSubhead: "Turvallisia, luotettavia ja skaalautuvia teknologiaratkaisuja yrityksille.",
+                tag1: "IT-tuki ja hallitut IT-palvelut",
+                tag2: "Verkkosuunnittelu ja verkkoinfrastruktuuri",
+                tag3: "Pilvi-infrastruktuuri ja hallinta",
+                tag4: "Kyberturvallisuus ja verkkoturvallisuus",
                 formTitle: "Ota yhteyttä MEHErixiin",
                 formRequired: "Tähdellä merkityt kentät ovat pakollisia.",
                 formName: "Koko nimi *",
@@ -896,11 +910,12 @@
                 navAbout: "Om oss",
                 navServices: "Tjänster",
                 navProjects: "Projekt",
-                contactTitle: "Låt oss prata om ditt nästa dataprojekt",
-                contactSubhead: "Berätta lite om ditt användningsfall så återkommer vi med idéer – inte skräppost. Vi svarar vanligtvis inom en arbetsdag.",
-                tag1: "<span>✨</span>AI-, data- och maskininlärningslösningar",
-                tag2: "<span>✨</span>IT-support och molninfrastruktur",
-                tag3: "<span>✨</span>Intelligenta instrumentpaneler och automation",
+                contactTitle: "Låt oss diskutera ditt nästa IT-projekt",
+                contactSubhead: "Säkra, tillförlitliga och skalbara tekniklösningar för företag.",
+                tag1: "IT-support och hanterade IT-tjänster",
+                tag2: "Nätverksteknik och infrastruktur",
+                tag3: "Molninfrastruktur och förvaltning",
+                tag4: "Cybersäkerhet och nätverkssäkerhet",
                 formTitle: "Kontakta MEHErix",
                 formRequired: "Fält markerade med * är obligatoriska.",
                 formName: "Fullständigt namn *",
