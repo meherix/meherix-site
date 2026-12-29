@@ -1,0 +1,39 @@
+/* Shared MEHErix navigation. Namespaced to avoid legacy page CSS conflicts. */
+:root{--mx-nav-height:68px;--mx-ink:#0b1220;--mx-blue:#1e40af;--mx-muted:#64748b;--mx-line:#e2e8f0;--mx-paper:#fbfbf8}
+html{scroll-padding-top:calc(var(--mx-nav-height) + 16px)}
+.mx-nav,.mx-nav *,.mx-nav *::before,.mx-nav *::after{box-sizing:border-box}
+.mx-nav{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(251,251,248,.98);border-bottom:1px solid var(--mx-line);font-family:'Inter Tight','Inter',system-ui,sans-serif;color:var(--mx-ink);line-height:1.4}
+.mx-nav-inner{width:min(100%,1200px);height:var(--mx-nav-height);margin:0 auto;padding:0 clamp(14px,4vw,32px);display:flex;align-items:center;justify-content:space-between;gap:16px}
+.mx-brand{text-decoration:none!important;display:flex;align-items:center;gap:10px;flex-shrink:0;color:var(--mx-ink)!important;min-width:0}
+.mx-logo{display:block;width:40px;height:40px;border-radius:10px;object-fit:cover;box-shadow:0 3px 10px rgba(30,64,175,.16);flex-shrink:0}
+.mx-name{display:block;font-size:18px;font-weight:700;letter-spacing:-.025em;line-height:1.15}
+.mx-tagline{display:block;color:var(--mx-muted);font-size:10px;margin-top:3px;font-weight:500;white-space:nowrap}
+.mx-links{display:flex;align-items:center;gap:clamp(12px,1.9vw,26px)}
+.mx-links a{font:500 14px/1.4 'Inter Tight','Inter',system-ui,sans-serif;text-decoration:none!important;color:#334155;white-space:nowrap;border-radius:6px}
+.mx-links a:hover,.mx-links a[aria-current="page"]{color:var(--mx-blue)}
+.mx-links a[aria-current="page"]:not(.mx-login){font-weight:700}
+.mx-links .mx-login{display:inline-flex;justify-content:center;align-items:center;padding:10px 17px;background:var(--mx-ink);border:1px solid var(--mx-ink);border-radius:8px;color:white;font-weight:600}
+.mx-links .mx-login:hover,.mx-links .mx-login[aria-current="page"]{background:var(--mx-blue);border-color:var(--mx-blue);color:white}
+.mx-language{appearance:auto;font:500 12px/1.4 'Inter Tight','Inter',system-ui,sans-serif;background:white;color:#334155;border:1px solid var(--mx-line);border-radius:7px;padding:7px 5px;max-width:86px}
+.mx-menu-toggle,.mx-menu-close{display:none;align-items:center;justify-content:center;color:var(--mx-ink);background:white;border:1px solid var(--mx-line);border-radius:9px;width:44px;height:44px;cursor:pointer;padding:0}
+.mx-nav button:focus-visible,.mx-nav a:focus-visible,.mx-nav select:focus-visible{outline:3px solid #60a5fa;outline-offset:3px}
+.mx-menu-toggle svg,.mx-menu-close svg{width:22px;height:22px}
+.mx-backdrop,.mx-drawer-heading,.mx-register{display:none}
+.mx-nav .mx-backdrop[hidden]{display:none}
+html.mx-menu-open{overflow:hidden}
+@media(max-width:1024px){
+  .mx-menu-toggle{display:flex;flex-shrink:0}
+  .mx-nav-inner{gap:12px}
+  .mx-backdrop:not([hidden]){display:block;position:fixed;inset:var(--mx-nav-height) 0 0;background:rgba(11,18,32,.48);border:0;width:100%;height:calc(100dvh - var(--mx-nav-height));cursor:pointer}
+  .mx-links{display:none;position:fixed;top:var(--mx-nav-height);right:0;bottom:0;width:min(360px,100%);max-height:calc(100dvh - var(--mx-nav-height));background:var(--mx-paper);padding:20px;flex-direction:column;align-items:stretch;gap:4px;overflow-y:auto;overscroll-behavior:contain;box-shadow:-12px 12px 35px rgba(11,18,32,.12)}
+  .mx-links.is-open{display:flex}
+  .mx-drawer-heading{display:flex;align-items:center;justify-content:space-between;padding:0 0 12px;border-bottom:1px solid var(--mx-line);margin-bottom:6px;font-size:15px;font-weight:700}
+  .mx-menu-close{display:flex;width:38px;height:38px}
+  .mx-links a:not(.mx-login){font-size:16px;white-space:normal;padding:13px 10px;min-height:44px}
+  .mx-links a[aria-current="page"]:not(.mx-login){background:#e8efff}
+  .mx-links .mx-login{margin-top:14px;font-size:15px;min-height:46px}
+  .mx-links .mx-register{display:block;text-align:center;border:1px solid var(--mx-line);margin-top:5px}
+  .mx-language{align-self:flex-start;margin:12px 10px;min-height:40px;max-width:120px;font-size:14px}
+}
+@media(max-width:330px){.mx-tagline{font-size:9px}.mx-name{font-size:16px}.mx-logo{width:36px;height:36px}.mx-nav-inner{padding-inline:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
