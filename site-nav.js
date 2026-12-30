@@ -8,9 +8,9 @@
   const mobile = matchMedia('(max-width:1024px)');
   const language = nav.querySelector('.mx-language');
   const labels = {
-    en: {home:'Home',services:'Services',about:'About',how:'How we work',contact:'Contact',login:'Log in',register:'Register',menu:'Menu'},
-    fi: {home:'Koti',services:'Palvelut',about:'Tietoa meistä',how:'Näin toimimme',contact:'Yhteystiedot',login:'Kirjaudu',register:'Rekisteröidy',menu:'Valikko'},
-    sv: {home:'Hem',services:'Tjänster',about:'Om oss',how:'Så arbetar vi',contact:'Kontakt',login:'Logga in',register:'Registrera',menu:'Meny'}
+    en: {home:'Home',services:'Services',about:'About',how:'How we work',contact:'Contact us',menu:'Menu'},
+    fi: {home:'Koti',services:'Palvelut',about:'Tietoa meistä',how:'Näin toimimme',contact:'Ota yhteyttä',menu:'Valikko'},
+    sv: {home:'Hem',services:'Tjänster',about:'Om oss',how:'Så arbetar vi',contact:'Kontakta oss',menu:'Meny'}
   };
   let opened = false;
   function setOpen(next, restore = true) {
@@ -43,7 +43,7 @@
   setOpen(false, false);
   function applyLanguage(value) {
     const lang = labels[value] ? value : 'en';
-    nav.querySelectorAll('[data-mx-label]').forEach(el => { el.textContent = labels[lang][el.dataset.mxLabel]; el.lang = lang; });
+    nav.querySelectorAll('[data-mx-label]').forEach(el => { const label = labels[lang][el.dataset.mxLabel]; if (label) { el.textContent = label; el.lang = lang; } });
     if (language) language.value = lang;
     try { localStorage.setItem('meherix-lang', lang); } catch {}
     if (typeof window.changeLanguage === 'function') window.changeLanguage(lang);
