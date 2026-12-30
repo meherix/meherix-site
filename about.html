@@ -1,760 +1,83 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>MEHErix - Insight Shines Through</title>
-
-  <!-- Basic SEO / Social -->
-  <meta name="description"
-    content="MEHErix is an AI and Data Innovation Company in Finland, focused on Artificial Intelligence, Machine Learning, and Data-Driven Solutions." />
-  <meta name="theme-color" content="#0077b6" />
+  <title>About MEHErix | IT, Cloud &amp; Cybersecurity Services</title>
+  <meta name="description" content="Learn about MEHErix, a Finland-based IT services business focused on IT infrastructure, networking, cloud solutions and cybersecurity." />
+  <meta name="theme-color" content="#0b1528" />
   <link rel="icon" href="logo2.png" />
-
-  <meta property="og:title" content="MEHErix-Insight Shines Through" />
-  <meta property="og:description"
-    content="Learn more about MEHErix, our mission, vision, values, and the team behind our AI and data solutions." />
+  <link rel="canonical" href="https://meherix.com/about.html" />
+  <meta property="og:title" content="About MEHErix — Insight Shines Through" />
+  <meta property="og:description" content="Learn about MEHErix and our vision, mission, values and expertise in IT infrastructure, networking, cloud and cybersecurity." />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="/og-cover.png" />
-  <meta property="og:url" content="https://your-domain.example/about.html" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="MEHErix — About" />
-  <meta name="twitter:description"
-    content="Turning data into intelligence. Driving AI into action. Learn more about MEHErix." />
-  <meta name="twitter:image" content="/og-cover.png" />
-
-  <!-- Fonts -->
+  <meta property="og:url" content="https://meherix.com/about.html" />
+  <meta property="og:image" content="https://meherix.com/logo2.png" />
+  <meta property="og:image:alt" content="MEHErix logo" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="About MEHErix" />
+  <meta name="twitter:description" content="Reliable IT infrastructure, network engineering, cloud solutions and cybersecurity services in Finland." />
+  <meta name="twitter:image" content="https://meherix.com/logo2.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@900&family=Poppins:wght@300;400&display=swap"
-    rel="stylesheet">
-
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
-    :root {
-      --bg: #ffffff;
-      --light: #f8f9fa;
-      --ink: #1d3557;
-      --text: #457b9d;
-      --muted: #6c757d;
-      --card: #ffffff;
-      --brand: #0077b6;
-      --brand-ink: #ffffff;
-      --line: #dee2e6;
-      --shadow: 0 8px 24px rgba(29, 53, 87, .08);
-      --radius: 14px;
-      --maxw: 1120px;
-      --accent: #7A3CF6;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      margin: 0;
-      font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, Helvetica, sans-serif;
-      color: var(--text);
-      background: var(--bg);
-      line-height: 1.6;
-      padding-top: 70px;
-      position: relative;
-      min-height: 100vh;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .container {
-      width: min(100%, var(--maxw));
-      margin-inline: auto;
-      padding-inline: clamp(1rem, 4vw, 2rem);
-    }
-
-    /* ===== particles background ===== */
-    #tsparticles {
-      position: fixed;
-      inset: 0;
-      z-index: -1;
-    }
-
-    /* ===== nav ===== */
-    .nav {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      backdrop-filter: saturate(130%) blur(6px);
-      background: rgba(255, 255, 255, .9);
-      z-index: 20;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .nav__inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-      padding: .8rem 0;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: .75rem;
-      color: var(--ink);
-      font-weight: 700;
-      letter-spacing: .3px;
-    }
-
-    .brand__logo {
-      width: 40px;
-      height: 40px;
-      border-radius: 12px;
-      background-image: url('logo2.png');
-      background-size: cover;
-      background-position: center;
-      box-shadow: 0 6px 20px rgba(0, 119, 182, 0.35);
-    }
-
-    .brand-title-main {
-      font-size: 1.1rem;
-      line-height: 1.1;
-    }
-
-    .brand-tagline {
-      font-size: .78rem;
-      font-weight: 600;
-      color: var(--muted);
-    }
-
-    .navlinks {
-      display: flex;
-      gap: 1.5rem;
-      align-items: center;
-      font-weight: 600;
-      font-size: .95rem;
-    }
-
-    .navlinks a {
-      position: relative;
-      padding: 4px 0;
-    }
-
-    .navlinks a::after {
-      content: "";
-      position: absolute;
-      left: 0;
-      bottom: 0;
-      width: 100%;
-      height: 2px;
-      background: var(--brand);
-      transform: scaleX(0);
-      transform-origin: center;
-      transition: transform .25s;
-    }
-
-    .navlinks a:hover::after {
-      transform: scaleX(1);
-    }
-
-    .nav-toggle {
-      display: none;
-      background: none;
-      border: none;
-      cursor: pointer;
-      padding: 8px;
-    }
-
-    .icon-bar {
-      display: block;
-      width: 22px;
-      height: 2px;
-      background: var(--ink);
-      border-radius: 1px;
-      margin: 4px 0;
-    }
-
-    /* === LANGUAGE SWITCHER WRAPPER === */
-    .lang-switcher {
-      position: relative;
-    }
-
-    /* === BUTTON (Globe Icon) === */
-    .lang-btn {
-      background: none;
-      border: none;
-      cursor: pointer;
-      padding: 8px;
-      display: grid;
-      place-items: center;
-    }
-
-    .lang-btn svg {
-      width: 22px;
-      height: 22px;
-      color: var(--text);
-    }
-
-    /* === DROPDOWN === */
-    .lang-dropdown {
-      display: none;
-      position: absolute;
-      top: 100%;
-      right: 0;
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      padding: 0.5rem;
-      box-shadow: var(--shadow);
-      min-width: 120px;
-      z-index: 20;
-    }
-
-    /* Show dropdown on hover */
-    .lang-switcher:hover .lang-dropdown {
-      display: block;
-    }
-
-    /* links inside dropdown */
-    .lang-dropdown a {
-      display: block;
-      padding: 0.5rem 0.75rem;
-      border-radius: 8px;
-      color: var(--text);
-      text-decoration: none;
-      font-size: 0.9rem;
-    }
-
-    .lang-dropdown a:hover {
-      background: var(--light);
-      color: var(--brand);
-    }
-
-    /* Mobile fix */
-    @media (max-width: 820px) {
-      .lang-switcher {
-        position: static;
-      }
-    }
-
-    @media (max-width: 820px) {
-      .nav__inner {
-        padding-block: .6rem;
-      }
-
-      .navlinks {
-        display: none;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        right: 0;
-        background: rgba(255, 255, 255, .98);
-        flex-direction: column;
-        align-items: center;
-        padding: 1.3rem 0 1.6rem;
-        gap: 1rem;
-        border-top: 1px solid var(--line);
-        box-shadow: 0 10px 20px rgba(0, 0, 0, .05);
-      }
-
-      .navlinks.active {
-        display: flex;
-      }
-
-      .nav-toggle {
-        display: block;
-      }
-    }
-
-    /* ===== hero / title section ===== */
-    .site-top {
-      padding: clamp(4rem, 7vw, 5.5rem) 0 2.5rem;
-    }
-
-    .hero-about {
-      text-align: center;
-    }
-
-    .hero-logo-circle {
-      width: 72px;
-      height: 72px;
-      border-radius: 50%;
-      margin: 0 auto 0.75rem;
-      background: #ffffff;
-      border: 1px solid rgba(0, 119, 182, .15);
-      display: grid;
-      place-items: center;
-      box-shadow: 0 10px 30px rgba(0, 119, 182, .18);
-    }
-
-    .hero-logo-circle img {
-      width: 46px;
-      height: 46px;
-      border-radius: 12px;
-      display: block;
-    }
-
-    .hero-about h1 {
-      margin: 0;
-      font-family: 'Merriweather', serif;
-      font-size: clamp(2.1rem, 3vw + 0.5rem, 3rem);
-      color: var(--ink);
-    }
-
-    .hero-about .hero-subtitle {
-      margin-top: .25rem;
-      font-size: .98rem;
-      text-transform: uppercase;
-      letter-spacing: .15em;
-      color: var(--muted);
-      font-weight: 600;
-    }
-
-    .hero-about p {
-      max-width: 58ch;
-      margin: 1rem auto 0;
-      color: var(--muted);
-      text-align: justify;
-      hyphens: auto;
-      font-family: 'Poppins', sans-serif;
-      font-weight: 300;
-    }
-
-    /* ===== generic section styling ===== */
-    section {
-      padding: clamp(2.5rem, 4vw, 3.5rem) 0;
-    }
-
-    .section-head {
-      text-align: center;
-      margin-bottom: 1.75rem;
-    }
-
-    .section-kicker {
-      text-transform: uppercase;
-      letter-spacing: .12em;
-      font-size: .75rem;
-      color: var(--muted);
-      font-weight: 700;
-    }
-
-    .section-title {
-      font-family: 'Merriweather', serif;
-      font-size: clamp(1.7rem, 2vw + 0.6rem, 2.3rem);
-      color: var(--ink);
-      margin: .3rem 0 0;
-    }
-
-    .section-sub {
-      max-width: 58ch;
-      margin: .6rem auto 0;
-      color: var(--muted);
-    }
-
-    /* ===== grid helpers ===== */
-    .grid-2 {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: clamp(1.5rem, 3vw, 2.25rem);
-    }
-
-    @media (max-width: 900px) {
-      .grid-2 {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    /* ===== mission / vision ===== */
-    .panel {
-      background: var(--card);
-      border-radius: var(--radius);
-      border: 1px solid var(--line);
-      box-shadow: var(--shadow);
-      padding: 1.5rem 1.6rem;
-    }
-
-    .panel h3 {
-      margin: 0 0 .4rem;
-      font-size: 1.15rem;
-      color: var(--ink);
-    }
-
-    .panel p {
-      margin: 0;
-      color: var(--muted);
-      text-align: justify;
-    }
-
-    /* ===== values ===== */
-    .values-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: clamp(1.25rem, 3vw, 1.8rem);
-    }
-
-    @media (max-width: 900px) {
-      .values-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    .value-card {
-      background: var(--card);
-      border-radius: var(--radius);
-      border: 1px solid var(--line);
-      box-shadow: var(--shadow);
-      padding: 1.4rem 1.5rem;
-      transition: transform .18s ease, box-shadow .18s ease;
-    }
-
-    .value-card:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 14px 32px rgba(29, 53, 87, .16);
-    }
-
-    .value-chip {
-      display: inline-flex;
-      align-items: center;
-      gap: .5rem;
-      padding: .3rem .6rem;
-      border-radius: 999px;
-      background: rgba(0, 119, 182, .06);
-      font-size: .75rem;
-      font-weight: 600;
-      color: var(--brand);
-      margin-bottom: .4rem;
-    }
-
-    .value-card h3 {
-      margin: 0 0 .4rem;
-      font-size: 1.05rem;
-      color: var(--ink);
-    }
-
-    .value-card p {
-      margin: 0;
-      color: var(--muted);
-      font-size: .93rem;
-      text-align: justify;
-    }
-
-    /* ===== story / timeline ===== */
-    .timeline {
-      position: relative;
-      padding-left: 20px;
-      margin-top: 1rem;
-    }
-
-    .timeline::before {
-      content: "";
-      position: absolute;
-      left: 8px;
-      top: 4px;
-      bottom: 4px;
-      width: 2px;
-      background: rgba(0, 119, 182, .2);
-    }
-
-    .t-item {
-      position: relative;
-      padding: .9rem 0 .9rem 1.2rem;
-    }
-
-    .t-item::before {
-      content: "";
-      position: absolute;
-      left: -2px;
-      top: 16px;
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      background: var(--brand);
-      box-shadow: 0 0 0 3px rgba(0, 119, 182, .2);
-    }
-
-    .t-item h4 {
-      margin: 0 0 .25rem;
-      font-size: 1rem;
-      color: var(--ink);
-    }
-
-    .t-item p {
-      margin: 0;
-      color: var(--muted);
-      font-size: .93rem;
-      text-align: justify;
-    }
-
-    /* ===== team ===== */
-    .team-grid {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 1.2rem;
-      margin-top: 1.25rem;
-    }
-
-    @media (max-width: 1100px) {
-      .team-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-    }
-
-    @media (max-width: 640px) {
-      .team-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    .person {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      padding: 1rem;
-      display: grid;
-      grid-template-columns: 60px 1fr;
-      gap: .75rem;
-      align-items: center;
-      box-shadow: var(--shadow);
-    }
-
-    .avatar {
-      width: 60px;
-      height: 60px;
-      border-radius: 12px;
-      display: grid;
-      place-items: center;
-      font-weight: 800;
-      color: #fff;
-      background: linear-gradient(135deg, #0077b6, #1d3557);
-      font-size: 1.1rem;
-    }
-
-    .person h4 {
-      margin: 0 0 .15rem;
-      font-size: .98rem;
-      color: var(--ink);
-    }
-
-    .person small {
-      color: var(--muted);
-      font-size: .8rem;
-    }
-
-    /* ===== CTA / contact ===== */
-    .cta-wrap {
-      background: linear-gradient(135deg, #0d1b2a, #1d3557);
-      border-radius: 22px;
-      padding: 1.7rem 1.8rem;
-      color: #e5e7eb;
-      display: grid;
-      gap: 1rem;
-      grid-template-columns: 1.4fr auto;
-      align-items: center;
-      box-shadow: 0 18px 40px rgba(15, 23, 42, .45);
-    }
-
-    @media (max-width: 760px) {
-      .cta-wrap {
-        grid-template-columns: 1fr;
-        text-align: left;
-      }
-
-      .cta-actions {
-        justify-content: flex-start;
-      }
-    }
-
-    .cta-wrap h3 {
-      margin: 0 0 .3rem;
-      font-size: 1.3rem;
-    }
-
-    .cta-wrap p {
-      margin: 0;
-      font-size: .93rem;
-      color: rgba(249, 250, 251, .8);
-    }
-
-    .cta-actions {
-      display: flex;
-      gap: .6rem;
-      flex-wrap: wrap;
-      justify-content: flex-end;
-    }
-
-    .btn {
-      padding: .7rem 1.1rem;
-      border-radius: 999px;
-      border: 1px solid transparent;
-      font-weight: 600;
-      font-size: .9rem;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: .4rem;
-      text-decoration: none;
-    }
-
-    .btn-primary {
-      background: #22c55e;
-      color: #022c22;
-      border-color: #16a34a;
-    }
-
-    .btn-outline {
-      background: transparent;
-      color: #e5e7eb;
-      border-color: rgba(148, 163, 184, .7);
-    }
-
-    .btn:hover {
-      filter: brightness(.97);
-      transform: translateY(-1px);
-      box-shadow: 0 8px 24px rgba(15, 23, 42, .5);
-    }
-
-    .btn:active {
-      transform: translateY(0) scale(0.98);
-      box-shadow: none;
-    }
-
-    /* ===== footer ===== */
-    .site-footer-shell {
-      background: linear-gradient(165deg, #1d3557 0%, #0d1b2a 100%);
-      box-shadow: 0 -10px 40px rgba(29, 53, 87, .2);
-      border-top: 1px solid rgba(255, 255, 255, .1);
-      margin-top: 3rem;
-    }
-
-    .site-footer {
-      max-width: var(--maxw);
-      margin: 0 auto;
-      padding: clamp(2rem, 4vw, 3rem) clamp(1rem, 3vw, 2rem);
-      color: #fff;
-    }
-
-    .footer-grid {
-      display: grid;
-      grid-template-columns: 1.4fr 1fr 1fr 1fr;
-      gap: clamp(1rem, 2vw, 2rem);
-      align-items: flex-start;
-    }
-
-    .footer-brand h4 {
-      margin: 0 0 .5rem;
-      font-size: clamp(1.25rem, 1.1vw + 1rem, 1.6rem);
-      font-weight: 800;
-      letter-spacing: .2px;
-      color: #fff;
-    }
-
-    .footer-brand p {
-      margin: 0 0 1rem;
-      color: rgba(255, 255, 255, .78);
-      font-size: .9rem;
-    }
-
-    .footer-col h4 {
-      margin: 0 0 .75rem;
-      font-size: 1.02rem;
-      font-weight: 800;
-    }
-
-    .footer-col ul {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-      display: grid;
-      gap: .4rem;
-      font-size: .9rem;
-    }
-
-    .footer-col a {
-      color: rgba(255, 255, 255, .87);
-      text-decoration: none;
-    }
-
-    .footer-col a:hover {
-      text-decoration: underline;
-    }
-
-    .footer-sep {
-      margin: clamp(1.5rem, 3vw, 2rem) 0;
-      height: 1px;
-      border: 0;
-      background: linear-gradient(to right,
-          rgba(255, 255, 255, .08),
-          rgba(255, 255, 255, .25),
-          rgba(255, 255, 255, .08));
-    }
-
-    .footer-bottom {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: .75rem 1rem;
-      justify-content: space-between;
-      color: rgba(255, 255, 255, .88);
-      font-size: .9rem;
-    }
-
-    .footer-bottom a {
-      color: rgba(255, 255, 255, .9);
-      text-decoration: none;
-    }
-
-    .footer-bottom a:hover {
-      text-decoration: underline;
-    }
-
-    @media (max-width: 900px) {
-      .footer-grid {
-        grid-template-columns: 1fr 1fr;
-      }
-    }
-
-    @media (max-width: 560px) {
-      .footer-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .footer-bottom {
-        flex-direction: column;
-        text-align: center;
-      }
-    }
+:root{--about-bg:#fbfbf8;--about-warm:#f5f3ec;--about-surface:#fff;--about-ink:#0b1220;--about-muted:#64748b;--about-blue:#1e40af;--about-soft:#dbeafe;--about-line:rgba(11,18,32,.14);--about-font:'Inter Tight',system-ui,-apple-system,'Segoe UI',sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var(--about-bg);color:var(--about-ink);font-family:var(--about-font);font-size:16px;line-height:1.55;padding-top:var(--mx-nav-height,68px)}
+main{flex:1}
+.about-container{width:min(100%,1200px);margin:0 auto;padding-inline:clamp(1.25rem,4vw,2rem)}
+.about-hero{background:linear-gradient(125deg,#0b1528 0%,#142a43 100%);color:#fff;padding:clamp(2.5rem,6vw,5.75rem) 0}
+.about-hero__copy{max-width:780px}
+.about-hero__location{margin:0 0 1rem;color:#b6c8dc;font-size:.92rem;font-weight:500;line-height:1.5}
+.about-hero h1{font-size:clamp(2.25rem,5vw + .5rem,4.35rem);line-height:1.12;font-weight:600;letter-spacing:-.045em;margin:0;color:#fff;overflow-wrap:break-word}
+.about-hero__tagline{font-size:clamp(1.05rem,1vw + .85rem,1.35rem);font-weight:500;color:#7dd3fc;margin:.65rem 0 1.15rem}
+.about-hero__intro,.about-hero__purpose{max-width:66ch;line-height:1.65;color:#cbd5e1;font-size:clamp(1rem,.3vw + .93rem,1.12rem);margin:0}
+.about-hero__purpose{margin-top:.65rem}
+.about-section{padding:clamp(2.5rem,5vw,4.5rem) 0}
+.about-section--warm{background:var(--about-warm)}
+.about-section h2{color:var(--about-ink);font-size:clamp(1.7rem,2.4vw + .65rem,2.5rem);font-weight:600;line-height:1.2;letter-spacing:-.035em;margin:0 0 clamp(1.25rem,3vw,2rem);overflow-wrap:break-word}
+.about-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.about-card{display:grid;grid-template-columns:48px minmax(0,1fr);align-content:start;align-items:start;gap:1rem;min-width:0;background:var(--about-surface);border:1px solid var(--about-line);border-radius:16px;padding:clamp(1.2rem,2.5vw,1.8rem)}
+.about-icon{width:48px;height:48px;display:grid;place-items:center;flex:none;border-radius:12px;background:var(--about-soft);color:var(--about-blue)}
+.about-icon svg{width:24px;height:24px}
+.about-card h3{margin:0 0 .45rem;font-size:1.2rem;line-height:1.3;font-weight:600;letter-spacing:-.015em;overflow-wrap:break-word}
+.about-card p{color:var(--about-muted);font-size:.98rem;line-height:1.6;margin:0}
+.about-expertise{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.9rem}
+.about-expertise li{display:flex;align-items:center;gap:.8rem;min-width:0;padding:1rem;background:var(--about-surface);border:1px solid var(--about-line);border-radius:12px;color:var(--about-ink);font-size:1rem;font-weight:600;line-height:1.4}
+.about-expertise li .about-icon{width:40px;height:40px;border-radius:9px}
+.about-expertise li .about-icon svg{width:22px;height:22px}
+.about-expertise li span:last-child{min-width:0;overflow-wrap:break-word}
+.about-actions{display:flex;justify-content:center;margin-top:1.4rem}
+.about-button{display:inline-flex;justify-content:center;align-items:center;gap:.55rem;border:1px solid var(--about-ink);border-radius:10px;padding:.85rem 1.25rem;min-height:48px;font-weight:600;font-size:.95rem;line-height:1.4;text-align:center;text-decoration:none;background:var(--about-ink);color:#fff}
+.about-button:hover{background:var(--about-blue);border-color:var(--about-blue)}
+.about-button--outline{background:transparent;color:var(--about-ink)}
+.about-button--outline:hover{background:var(--about-ink);color:#fff;border-color:var(--about-ink)}
+.about-button:focus-visible{outline:2px solid #2563eb;outline-offset:4px}
+.about-button svg{flex:none}
+.about-cta{text-align:center;background:var(--about-surface);border:1px solid var(--about-line);border-radius:16px;padding:clamp(1.5rem,4vw,3rem);max-width:930px;margin:auto}
+.about-cta h2{margin-bottom:.75rem}
+.about-cta p{color:var(--about-muted);max-width:60ch;margin:0 auto 1.3rem;line-height:1.6}
+@media(max-width:900px){.about-expertise{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.about-grid{grid-template-columns:1fr;gap:.8rem}.about-hero{padding:2.5rem 0}.about-section{padding:2.5rem 0}}
+@media(max-width:480px){.about-hero h1{font-size:clamp(2rem,8vw,2.65rem)}.about-hero__location{margin-bottom:.8rem}.about-card{grid-template-columns:40px minmax(0,1fr);gap:.8rem;padding:1.15rem}.about-icon{width:40px;height:40px;border-radius:9px}.about-icon svg{width:22px;height:22px}.about-expertise{grid-template-columns:1fr;gap:.65rem}.about-expertise li{padding:.85rem}.about-actions .about-button,.about-cta .about-button{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   </style>
-
-  <!-- structured data (JSON-LD only) -->
-  <script type="application/ld+json">
+  <link rel="stylesheet" href="site-nav.css">
+  <link rel="stylesheet" href="site-footer.css">
+<script type="application/ld+json">
   {
     "@context":"https://schema.org",
     "@type":"Organization",
     "name":"MEHErix",
     "url":"https://meherix.com",
-    "logo":"https://your-domain.example/logo.png"
+    "logo":"https://meherix.com/logo2.png"
   }
   </script>
-<link rel="stylesheet" href="site-nav.css">
-<link rel="stylesheet" href="site-footer.css">
 </head>
-
 <body>
-
-  <!-- particles background -->
-  <div id="tsparticles"></div>
-
-  <!-- NAV -->
-  <nav class="mx-nav" aria-label="Main navigation">
+<nav class="mx-nav" aria-label="Main navigation">
   <div class="mx-nav-inner">
     <a class="mx-brand" href="index.html" aria-label="MEHErix homepage">
       <img class="mx-logo" src="logo2.png" alt="" width="40" height="40">
@@ -776,146 +99,104 @@
   </div>
 </nav>
 
-  <!-- HERO / TITLE SECTION -->
-  <header class="site-top">
-    <div class="container hero-about">
-      <div class="hero-logo-circle">
-        <img src="logo2.png" alt="MEHErix logo">
+<main id="about-main">
+  <header class="about-hero" aria-labelledby="about-title">
+    <div class="about-container">
+      <div class="about-hero__copy">
+        <p class="about-hero__location" data-about-i18n="location">Vantaa, Finland</p>
+        <h1 id="about-title" data-about-i18n="title">About MEHErix</h1>
+        <p class="about-hero__tagline" data-about-i18n="tagline">Insight Shines Through</p>
+        <p class="about-hero__intro" data-about-i18n="intro">MEHErix is a Finland-based IT services business focused on reliable IT infrastructure, network engineering, cloud solutions and cybersecurity.</p>
+        <p class="about-hero__purpose" data-about-i18n="purpose">We aim to help businesses operate securely and efficiently through practical technology solutions.</p>
       </div>
-      <h1 data-translate-key="heroTitle">MEHErix</h1>
-      <div class="hero-subtitle" data-translate-key="heroSubtitle">AI &amp; Data Innovation Company</div>
-      <p data-translate-key="heroParagraph">
-        MEHErix is an AI and Data Innovation Company in Finland, focused on Artificial Intelligence, Machine Learning,
-        and Data-Driven Solutions. We help organisations turn data into practical, ethical and sustainable intelligence.
-      </p>
     </div>
   </header>
 
-  <main>
-    <!-- MISSION / VISION -->
-    <section id="mission">
-      <div class="container">
-        <div class="section-head">
-          <div class="section-kicker" data-translate-key="directionKicker">Our Direction</div>
-          <h2 class="section-title" data-translate-key="directionTitle">Vision &amp; Mission</h2>
-        </div>
-
-        <div class="grid-2">
-          <article class="panel">
-            <h3 data-translate-key="visionTitle">Vision</h3>
-            <p data-translate-key="visionText">Turning data into intelligence, driving AI into action.</p>
-          </article>
-          <article class="panel">
-            <h3 data-translate-key="missionTitle">Mission</h3>
-            <p data-translate-key="missionText">To create ethical, high-impact AI solutions that empower smarter and
-              sustainable decisions.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- CORE VALUES -->
-    <section id="values">
-      <div class="container">
-        <div class="section-head">
-          <div class="section-kicker" data-translate-key="valuesKicker">Core Values</div>
-          <h2 class="section-title" data-translate-key="valuesTitle">How We Build — Faster, Smarter, Scalable</h2>
-          <p class="section-sub" data-translate-key="valuesSubhead">
-            Every engagement is designed for clarity, agility and measurable value — so AI becomes something your teams
-            can actually trust and use.
-          </p>
-        </div>
-
-        <div class="values-grid">
-          <article class="value-card">
-            <div class="value-chip" data-translate-key="value1Chip">⚙️ Engineering Clarity</div>
-            <h3 data-translate-key="value1Title">Transparent Data &amp; Models</h3>
-            <p data-translate-key="value1Text">We document, test and explain our pipelines and models, so stakeholders
-              understand how things work and
-              can make decisions with confidence.</p>
-          </article>
-
-          <article class="value-card">
-            <div class="value-chip" data-translate-key="value2Chip">🌱 Impact First</div>
-            <h3 data-translate-key="value2Title">Increase Operational Value</h3>
-            <p data-translate-key="value2Text">We focus on measurable improvements in reliability, efficiency, and smarter decision-making.</p>
-          </article>
-
-          <article class="value-card">
-            <div class="value-chip" data-translate-key="value3Chip">🔒 Responsible AI</div>
-            <h3 data-translate-key="value3Title">Ethics &amp; Data Security</h3>
-            <p data-translate-key="value3Text">We build with privacy-by-design, least‑privilege access, and continuous
-              monitoring across the stack to
-              keep your data safe and compliant.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- TEAM -->
-    <section id="team">
-      <div class="container">
-        <div class="section-head">
-          <div class="section-kicker" data-translate-key="expertsKicker">Our Experts</div>
-          <h2 class="section-title" data-translate-key="expertsTitle">The Minds Behind the Mission</h2>
-          <p class="section-sub" data-translate-key="expertsSubhead">
-            Our team brings together data science, engineering, UX, and computer vision to turn complex challenges into
-            usable solutions and services.
-          </p>
-        </div>
-
-        <div class="team-grid">
-          <div class="person">
-            <div class="avatar">MX</div>
-            <div>
-              <h4 data-translate-key="teamRole1">Lead, AI &amp; Data</h4>
-              <small data-translate-key="teamSkills1">Predictive modelling • MLOps • Azure Fabric</small>
-            </div>
-          </div>
-          <div class="person">
-            <div class="avatar">DS</div>
-            <div>
-              <h4 data-translate-key="teamRole2">Data Engineer</h4>
-              <small data-translate-key="teamSkills2">Lakehouse • ELT • Power BI</small>
-            </div>
-          </div>
-          <div class="person">
-            <div class="avatar">UX</div>
-            <div>
-              <h4 data-translate-key="teamRole3">Solution Design &amp; UX</h4>
-              <small data-translate-key="teamSkills3">Dashboard design • Accessibility</small>
-            </div>
-          </div>
-          <div class="person">
-            <div class="avatar">CV</div>
-            <div>
-              <h4 data-translate-key="teamRole4">Vision &amp; Robotics</h4>
-              <small data-translate-key="teamSkills4">Edge AI • Computer vision</small>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTACT CTA -->
-    <section id="contact">
-      <div class="container">
-        <div class="cta-wrap">
+  <section class="about-section" id="mission" aria-labelledby="direction-heading">
+    <div class="about-container">
+      <h2 id="direction-heading" data-about-i18n="direction">Vision and mission</h2>
+      <div class="about-grid">
+        <article class="about-card">
+          <span class="about-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="2.5"/></svg></span>
           <div>
-            <h3 data-translate-key="ctaTitle">Work with MEHErix</h3>
-            <p data-translate-key="ctaText">Tell us your goal — we’ll help map the data, the model and the roadmap to
-              get you there.</p>
+            <h3 data-about-i18n="visionTitle">Our vision</h3>
+            <p data-about-i18n="visionText">To become a trusted technology partner for businesses seeking reliable, secure and scalable IT solutions.</p>
           </div>
-          <div class="cta-actions">
-            <a class="btn btn-primary" href="contact.html" data-translate-key="ctaBtn">Book a discovery call</a>
+        </article>
+        <article class="about-card">
+          <span class="about-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span>
+          <div>
+            <h3 data-about-i18n="missionTitle">Our mission</h3>
+            <p data-about-i18n="missionText">To deliver practical IT, networking, cloud and cybersecurity solutions that support business operations.</p>
           </div>
-        </div>
+        </article>
       </div>
-    </section>
-  </main>
+    </div>
+  </section>
 
-  <!-- ====== FOOTER ====== -->
-  <footer class="mx-footer" id="contact-footer" aria-label="Website footer">
+  <section class="about-section about-section--warm" id="values" aria-labelledby="values-heading">
+    <div class="about-container">
+      <h2 id="values-heading" data-about-i18n="valuesTitle">Core values</h2>
+      <div class="about-grid">
+        <article class="about-card">
+          <span class="about-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <div>
+            <h3 data-about-i18n="securityTitle">Security</h3>
+            <p data-about-i18n="securityText">Protecting systems, networks and information.</p>
+          </div>
+        </article>
+        <article class="about-card">
+          <span class="about-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01M11 6.5h6M11 17.5h6"/></svg></span>
+          <div>
+            <h3 data-about-i18n="reliabilityTitle">Reliability</h3>
+            <p data-about-i18n="reliabilityText">Keeping business technology dependable.</p>
+          </div>
+        </article>
+        <article class="about-card">
+          <span class="about-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h13a2 2 0 0 1 2 2z"/><path d="M7 8h9M7 12h6"/></svg></span>
+          <div>
+            <h3 data-about-i18n="transparencyTitle">Transparency</h3>
+            <p data-about-i18n="transparencyText">Clear communication, scope and expectations.</p>
+          </div>
+        </article>
+        <article class="about-card">
+          <span class="about-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 17 6-6 4 4 8-8M15 7h6v6"/></svg></span>
+          <div>
+            <h3 data-about-i18n="improvementTitle">Continuous improvement</h3>
+            <p data-about-i18n="improvementText">Improving IT environments as business needs evolve.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="about-section" id="expertise" aria-labelledby="expertise-heading">
+    <div class="about-container">
+      <h2 id="expertise-heading" data-about-i18n="expertiseTitle">Our expertise</h2>
+      <ul class="about-expertise" role="list">
+        <li><span class="about-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span><span data-about-i18n="expertiseIT">IT Support &amp; Management</span></li>
+        <li><span class="about-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="9" y="2" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/><path d="M12 8v4M5 16v-4h14v4"/></svg></span><span data-about-i18n="expertiseNetwork">Network Engineering</span></li>
+        <li><span class="about-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 18a5 5 0 1 1 .8-9.94A6.5 6.5 0 0 1 20.5 10 4 4 0 0 1 19 18Z"/></svg></span><span data-about-i18n="expertiseCloud">Cloud Infrastructure</span></li>
+        <li><span class="about-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><span data-about-i18n="expertiseSecurity">Cybersecurity</span></li>
+      </ul>
+      <div class="about-actions">
+        <a class="about-button about-button--outline" href="index.html#services"><span data-about-i18n="explore">Explore services</span><svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="about-section about-section--warm" id="contact" aria-labelledby="about-cta-heading">
+    <div class="about-container">
+      <div class="about-cta">
+        <h2 id="about-cta-heading" data-about-i18n="ctaTitle">Let's work together.</h2>
+        <p data-about-i18n="ctaText">Discuss your business IT requirements with MEHErix.</p>
+        <a class="about-button" href="contact.html"><span data-about-i18n="ctaLink">Contact us</span><svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="mx-footer" id="contact-footer" aria-label="Website footer">
   <div class="mx-footer-inner">
     <div class="mx-footer-grid">
       <div class="mx-footer-brand">
@@ -960,60 +241,113 @@
     </div>
   </div>
 </footer>
-<script>document.querySelectorAll('[data-mx-year]').forEach(el => el.textContent = new Date().getFullYear());</script>
-
-  <!-- scripts: particles + nav toggle + language -->
-  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.9.3/tsparticles.bundle.min.js"></script>
-  <script>
-    // Year in footer (extra safety, but we already set above)
-    (function () {
-      var y = document.getElementById('y');
-      if (y && !y.textContent) y.textContent = new Date().getFullYear();
-    })();
-
-
-    // Particles background
-    if (window.tsParticles) tsParticles.load("tsparticles", {
-      fpsLimit: 60,
-      background: { color: "#f8f9fa" },
-      particles: {
-        number: { value: 80, density: { enable: true, value_area: 800 } },
-        color: { value: "#1d3557" },
-        shape: { type: "circle" },
-        opacity: { value: 0.5 },
-        size: { value: 3, random: true },
-        links: {
-          enable: true,
-          distance: 150,
-          color: "#457b9d",
-          opacity: 0.4,
-          width: 1
-        },
-        move: {
-          enable: true,
-          speed: 1.5,
-          direction: "none",
-          out_mode: "out"
-        }
-      },
-      interactivity: {
-        events: {
-          onhover: { enable: true, mode: "repulse" },
-          onclick: { enable: true, mode: "push" }
-        },
-        modes: {
-          repulse: { distance: 100 },
-          push: { quantity: 4 }
-        }
-      },
-      detectRetina: true
+<script>
+(() => {
+  const copy = {
+  "en": {
+    "location": "Vantaa, Finland",
+    "title": "About MEHErix",
+    "tagline": "Insight Shines Through",
+    "intro": "MEHErix is a Finland-based IT services business focused on reliable IT infrastructure, network engineering, cloud solutions and cybersecurity.",
+    "purpose": "We aim to help businesses operate securely and efficiently through practical technology solutions.",
+    "direction": "Vision and mission",
+    "visionTitle": "Our vision",
+    "visionText": "To become a trusted technology partner for businesses seeking reliable, secure and scalable IT solutions.",
+    "missionTitle": "Our mission",
+    "missionText": "To deliver practical IT, networking, cloud and cybersecurity solutions that support business operations.",
+    "valuesTitle": "Core values",
+    "securityTitle": "Security",
+    "securityText": "Protecting systems, networks and information.",
+    "reliabilityTitle": "Reliability",
+    "reliabilityText": "Keeping business technology dependable.",
+    "transparencyTitle": "Transparency",
+    "transparencyText": "Clear communication, scope and expectations.",
+    "improvementTitle": "Continuous improvement",
+    "improvementText": "Improving IT environments as business needs evolve.",
+    "expertiseTitle": "Our expertise",
+    "expertiseIT": "IT Support & Management",
+    "expertiseNetwork": "Network Engineering",
+    "expertiseCloud": "Cloud Infrastructure",
+    "expertiseSecurity": "Cybersecurity",
+    "explore": "Explore services",
+    "ctaTitle": "Let's work together.",
+    "ctaText": "Discuss your business IT requirements with MEHErix.",
+    "ctaLink": "Contact us"
+  },
+  "fi": {
+    "location": "Vantaa, Suomi",
+    "title": "Tietoa MEHErixistä",
+    "tagline": "Insight Shines Through",
+    "intro": "MEHErix on Suomessa toimiva IT-palveluyritys, joka keskittyy luotettavaan IT-infrastruktuuriin, verkkoratkaisuihin, pilvipalveluihin ja kyberturvallisuuteen.",
+    "purpose": "Tavoitteenamme on auttaa yrityksiä toimimaan turvallisesti ja tehokkaasti käytännönläheisten teknologiaratkaisujen avulla.",
+    "direction": "Visio ja missio",
+    "visionTitle": "Visiomme",
+    "visionText": "Tulla luotettavaksi teknologiakumppaniksi yrityksille, jotka etsivät toimintavarmoja, turvallisia ja skaalautuvia IT-ratkaisuja.",
+    "missionTitle": "Missiomme",
+    "missionText": "Tarjota käytännönläheisiä IT-, verkko-, pilvi- ja kyberturvallisuusratkaisuja, jotka tukevat yritysten toimintaa.",
+    "valuesTitle": "Arvomme",
+    "securityTitle": "Tietoturva",
+    "securityText": "Järjestelmien, verkkojen ja tietojen suojaaminen.",
+    "reliabilityTitle": "Luotettavuus",
+    "reliabilityText": "Yritysten teknologian toimintavarmuuden ylläpitäminen.",
+    "transparencyTitle": "Avoimuus",
+    "transparencyText": "Selkeä viestintä, työn laajuus ja odotukset.",
+    "improvementTitle": "Jatkuva kehittäminen",
+    "improvementText": "IT-ympäristöjen kehittäminen liiketoiminnan tarpeiden muuttuessa.",
+    "expertiseTitle": "Osaamisalueemme",
+    "expertiseIT": "IT-tuki ja ylläpito",
+    "expertiseNetwork": "Verkkoratkaisut",
+    "expertiseCloud": "Pilvi-infrastruktuuri",
+    "expertiseSecurity": "Kyberturvallisuus",
+    "explore": "Tutustu palveluihin",
+    "ctaTitle": "Tehdään yhteistyötä.",
+    "ctaText": "Keskustele yrityksesi IT-tarpeista MEHErixin kanssa.",
+    "ctaLink": "Ota yhteyttä"
+  },
+  "sv": {
+    "location": "Vanda, Finland",
+    "title": "Om MEHErix",
+    "tagline": "Insight Shines Through",
+    "intro": "MEHErix är ett finländskt IT-tjänsteföretag med fokus på tillförlitlig IT-infrastruktur, nätverk, molnlösningar och cybersäkerhet.",
+    "purpose": "Vårt mål är att hjälpa företag att arbeta säkert och effektivt med praktiska tekniklösningar.",
+    "direction": "Vision och uppdrag",
+    "visionTitle": "Vår vision",
+    "visionText": "Att bli en betrodd teknikpartner för företag som söker tillförlitliga, säkra och skalbara IT-lösningar.",
+    "missionTitle": "Vårt uppdrag",
+    "missionText": "Att leverera praktiska IT-, nätverks-, moln- och cybersäkerhetslösningar som stödjer företagens verksamhet.",
+    "valuesTitle": "Våra värderingar",
+    "securityTitle": "Säkerhet",
+    "securityText": "Skydd av system, nätverk och information.",
+    "reliabilityTitle": "Tillförlitlighet",
+    "reliabilityText": "Att hålla företagens teknik tillförlitlig.",
+    "transparencyTitle": "Transparens",
+    "transparencyText": "Tydlig kommunikation, omfattning och förväntningar.",
+    "improvementTitle": "Kontinuerlig förbättring",
+    "improvementText": "Att utveckla IT-miljöer när verksamhetens behov förändras.",
+    "expertiseTitle": "Våra kompetensområden",
+    "expertiseIT": "IT-support och IT-hantering",
+    "expertiseNetwork": "Nätverk",
+    "expertiseCloud": "Molninfrastruktur",
+    "expertiseSecurity": "Cybersäkerhet",
+    "explore": "Utforska tjänsterna",
+    "ctaTitle": "Låt oss arbeta tillsammans.",
+    "ctaText": "Diskutera ditt företags IT-behov med MEHErix.",
+    "ctaLink": "Kontakta oss"
+  }
+};
+  const main = document.getElementById('about-main');
+  window.changeLanguage = function (lang) {
+    const language = Object.prototype.hasOwnProperty.call(copy, lang) ? lang : 'en';
+    if (!main) return;
+    main.lang = language;
+    main.querySelectorAll('[data-about-i18n]').forEach(node => {
+      const value = copy[language][node.dataset.aboutI18n];
+      if (value) node.textContent = value;
     });
-  </script>
-
+  };
+  document.querySelectorAll('[data-mx-year]').forEach(el => el.textContent = new Date().getFullYear());
+})();
+</script>
 <script src="site-nav.js" defer></script>
 </body>
-
-
 </html>
-
-
