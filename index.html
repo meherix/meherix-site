@@ -146,45 +146,24 @@ section{padding:clamp(4rem,8vw,7rem) 0}
 .section-lead{margin-top:1rem;font-size:1.1rem;color:var(--muted);max-width:60ch;line-height:1.55}
 .section-head{margin-bottom:clamp(2.5rem,5vw,4rem)}
 
-/* ============================================================
-   SERVICES — expanded 6-card grid
-   ============================================================ */
-.services{background:var(--bg-warm)}
-
-/* Category headers inside the grid */
-.svc-category{
-  grid-column:1/-1;display:flex;align-items:center;gap:1rem;
-  margin-top:1rem;margin-bottom:-.25rem;
-}
-.svc-category:first-child{margin-top:0}
-.svc-category__label{
-  font-family:var(--font-mono);font-size:.72rem;letter-spacing:.12em;
-  text-transform:uppercase;color:var(--muted);font-weight:600;white-space:nowrap;
-}
-.svc-category__line{flex:1;height:1px;background:var(--line-strong)}
-
-.services__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
-@media (max-width:980px){.services__grid{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:640px){.services__grid{grid-template-columns:1fr}}
-
-.service{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.75rem;transition:transform .3s,box-shadow .3s,border-color .3s;position:relative;overflow:hidden;display:flex;flex-direction:column;gap:.4rem}
-.service::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--brand),var(--accent));transform:scaleX(0);transform-origin:left;transition:transform .4s ease}
-.service:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:transparent}
-.service:hover::before{transform:scaleX(1)}
-.service__icon{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;margin-bottom:.4rem}
-.service__icon svg{width:22px;height:22px}
-.service__icon--blue{background:var(--brand-soft);color:var(--brand)}
-.service__icon--cyan{background:#CFFAFE;color:#0891B2}
-.service__icon--purple{background:#EDE9FE;color:#7C3AED}
-.service__icon--green{background:#D1FAE5;color:#059669}
-.service__icon--orange{background:#FFF7ED;color:#C2410C}
-.service__icon--rose{background:#FFE4E6;color:#E11D48}
-.service h3{margin-bottom:.2rem}
-.service p{color:var(--muted);font-size:.92rem;line-height:1.5;margin-bottom:.5rem}
-.service__tags{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:auto;padding-top:.5rem}
-.service__tag{font-family:var(--font-mono);font-size:.65rem;letter-spacing:.05em;text-transform:uppercase;padding:.2rem .55rem;border-radius:999px;background:var(--bg-warm);color:var(--muted);border:1px solid var(--line)}
-.service__link{margin-top:.75rem;font-size:.85rem;font-weight:600;color:var(--ink);display:inline-flex;align-items:center;gap:.4rem;transition:color .2s,gap .2s}
-.service__link:hover{color:var(--brand);gap:.6rem}
+/* SERVICES */
+.services{background:var(--bg-warm);padding:clamp(3rem,6vw,5.5rem) 0}
+.services .section-head{margin-bottom:clamp(1.75rem,3vw,2.5rem)}
+.services .section-title{max-width:none}
+.services .section-lead{margin-top:.65rem;max-width:65ch;font-size:1.04rem}
+.services__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.service{display:grid;grid-template-columns:48px minmax(0,1fr);align-content:start;align-items:start;gap:1rem;background:var(--surface);border:1px solid var(--line-strong);border-radius:var(--radius);padding:clamp(1.25rem,2.5vw,1.9rem)}
+.service__icon{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;background:var(--brand-soft);color:var(--brand)}
+.service__icon svg{width:24px;height:24px}
+.service__content{min-width:0}
+.service h3{font-family:var(--font-body);font-size:clamp(1.12rem,1.3vw,1.3rem);font-weight:600;line-height:1.3;letter-spacing:-.015em;font-variation-settings:normal;margin:0 0 .45rem;overflow-wrap:break-word}
+.service p{color:var(--muted);font-size:.98rem;line-height:1.55;margin:0}
+.service__list{margin:.85rem 0 0;padding-left:1.1rem;display:grid;gap:.3rem;color:var(--ink-soft);font-size:.92rem;line-height:1.5}
+.service__list li::marker{color:var(--brand)}
+.services__action{margin-top:1.5rem;display:flex;justify-content:center}
+.services__action a:focus-visible{outline:3px solid var(--brand);outline-offset:4px}
+@media (max-width:720px){.services__grid{grid-template-columns:1fr}}
+@media (max-width:420px){.service{grid-template-columns:40px minmax(0,1fr);gap:.8rem;padding:1.15rem}.service__icon{width:40px;height:40px;border-radius:9px}.service__icon svg{width:22px;height:22px}.services__action .btn{width:100%;justify-content:center}}
 
 /* HOW WE WORK */
 .how{background:var(--bg)}
@@ -433,150 +412,72 @@ section{padding:clamp(4rem,8vw,7rem) 0}
 <!-- ============================================================
      SERVICES — expanded with IT Support, Data/AI/ML, Physical AI
      ============================================================ -->
-<section class="services" id="services">
+<section class="services" id="services" aria-labelledby="services-heading">
   <div class="container">
-    <div class="section-head reveal">
-      <div class="eyebrow" data-translate-key="servicesEyebrow">What we do</div>
-      <h2 class="section-title" data-translate-key="servicesTitle">
-        From <em>IT helpdesk</em> to Physical AI — one team, full stack.
-      </h2>
-      <p class="section-lead" data-translate-key="servicesLead">
-        We cover the full technology lifecycle: keep your infrastructure running, turn your data into working ML systems, and push intelligence into the physical world.
-      </p>
+    <div class="section-head">
+      <h2 class="section-title" id="services-heading" data-service-i18n="title">Our services</h2>
+      <p class="section-lead" data-service-i18n="lead">Reliable IT support, network infrastructure, cloud services and cybersecurity for your business.</p>
     </div>
 
-    <div class="services__grid reveal-stagger">
-
-      <!-- ── IT SUPPORT ── -->
-      <div class="svc-category">
-        <span class="svc-category__label">IT Support &amp; Infrastructure</span>
-        <span class="svc-category__line"></span>
-      </div>
-
+    <div class="services__grid">
       <article class="service">
-        <div class="service__icon service__icon--purple">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+        <div class="service__icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+        <div class="service__content">
+          <h3 data-service-i18n="itTitle">IT Support &amp; Managed IT Services</h3>
+          <p data-service-i18n="itDesc">Practical support to keep your everyday IT running smoothly.</p>
+          <ul class="service__list">
+            <li data-service-i18n="itItem1">Remote and on-site IT support</li>
+            <li data-service-i18n="itItem2">Microsoft 365 and device management</li>
+            <li data-service-i18n="itItem3">User accounts and access management (IAM)</li>
+          </ul>
         </div>
-        <h3 data-translate-key="svcItHelpTitle">IT Helpdesk &amp; Support</h3>
-        <p data-translate-key="svcItHelpDesc">First-line and second-line IT support for your team. Ticketing, troubleshooting, remote assistance, and on-site visits when needed. We keep your people productive.</p>
-        <div class="service__tags">
-          <span class="service__tag">Ticketing</span>
-          <span class="service__tag">L1 / L2</span>
-          <span class="service__tag">Remote &amp; on-site</span>
-        </div>
-        <a href="contact.html" class="service__link">Discuss IT support <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
       </article>
 
       <article class="service">
-        <div class="service__icon service__icon--purple">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+        <div class="service__icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/><path d="M12 8v4M5 16v-4h14v4"/></svg></div>
+        <div class="service__content">
+          <h3 data-service-i18n="networkTitle">Network Engineering &amp; Infrastructure</h3>
+          <p data-service-i18n="networkDesc">Reliable, well-connected networks for your offices and business sites.</p>
+          <ul class="service__list">
+            <li data-service-i18n="networkItem1">Network design and installation</li>
+            <li data-service-i18n="networkItem2">Wi-Fi, routers, switches and cabling</li>
+            <li data-service-i18n="networkItem3">Network site surveys and troubleshooting</li>
+          </ul>
         </div>
-        <h3 data-translate-key="svcNetworkTitle">Network &amp; Cloud Infrastructure</h3>
-        <p data-translate-key="svcNetworkDesc">Design, deploy, and manage your network, servers, and cloud environments. Secure, monitored, and documented — so you don&rsquo;t have a single point of failure.</p>
-        <div class="service__tags">
-          <span class="service__tag">Networking</span>
-          <span class="service__tag">Cloud</span>
-          <span class="service__tag">Monitoring</span>
-        </div>
-        <a href="contact.html" class="service__link">Plan infrastructure <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
       </article>
 
       <article class="service">
-        <div class="service__icon service__icon--purple">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        <div class="service__icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a5 5 0 1 1 .8-9.94A6.5 6.5 0 0 1 20.5 10 4 4 0 0 1 19 18Z"/></svg></div>
+        <div class="service__content">
+          <h3 data-service-i18n="cloudTitle">Cloud Infrastructure &amp; Management</h3>
+          <p data-service-i18n="cloudDesc">Set up, manage and monitor cloud environments for your business.</p>
+          <ul class="service__list">
+            <li data-service-i18n="cloudItem1">Cloud setup and migration</li>
+            <li data-service-i18n="cloudItem2">Cloud administration and monitoring</li>
+            <li data-service-i18n="cloudItem3">Microsoft Azure and automation</li>
+          </ul>
         </div>
-        <h3 data-translate-key="svcSecurityTitle">IT Security &amp; Device Management</h3>
-        <p data-translate-key="svcSecurityDesc">Endpoint protection, MDM, access management, and security audits. We handle patch management, backup strategies, and incident response so you sleep better.</p>
-        <div class="service__tags">
-          <span class="service__tag">Endpoint</span>
-          <span class="service__tag">MDM</span>
-          <span class="service__tag">Backup</span>
-        </div>
-        <a href="contact.html" class="service__link">Review security <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
-      </article>
-
-      <!-- ── DATA, AI & ML ── -->
-      <div class="svc-category">
-        <span class="svc-category__label">Data, AI &amp; Machine Learning</span>
-        <span class="svc-category__line"></span>
-      </div>
-
-      <article class="service">
-        <div class="service__icon service__icon--blue">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
-        </div>
-        <h3 data-translate-key="svcDataTitle">Data Engineering &amp; Pipelines</h3>
-        <p data-translate-key="svcDataDesc">We consolidate, clean, and structure your messy data into reliable pipelines — ETL/ELT workflows, data lakes, and warehousing that feed your analytics and ML systems.</p>
-        <div class="service__tags">
-          <span class="service__tag">ETL / ELT</span>
-          <span class="service__tag">Postgres</span>
-          <span class="service__tag">Data lakes</span>
-        </div>
-        <a href="contact.html" class="service__link">Talk data <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
       </article>
 
       <article class="service">
-        <div class="service__icon service__icon--blue">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+        <div class="service__icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <div class="service__content">
+          <h3 data-service-i18n="securityTitle">Cybersecurity &amp; Network Security</h3>
+          <p data-service-i18n="securityDesc">Help protect your systems, networks and business data.</p>
+          <ul class="service__list">
+            <li data-service-i18n="securityItem1">Firewalls and device protection</li>
+            <li data-service-i18n="securityItem2">Security monitoring and vulnerability assessments</li>
+            <li data-service-i18n="securityItem3">Security incident response support</li>
+          </ul>
         </div>
-        <h3 data-translate-key="svcMlTitle">ML Model Development &amp; Deployment</h3>
-        <p data-translate-key="svcMlDesc">Custom models end-to-end: problem framing, training, evaluation, and deployed services your team can actually use — with monitoring, retraining, and proper MLOps.</p>
-        <div class="service__tags">
-          <span class="service__tag">Training</span>
-          <span class="service__tag">MLOps</span>
-          <span class="service__tag">Monitoring</span>
-        </div>
-        <a href="contact.html" class="service__link">Discuss a project <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
       </article>
+    </div>
 
-      <article class="service">
-        <div class="service__icon service__icon--cyan">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="9" y1="3" x2="9" y2="21"/><line x1="3" y1="12" x2="21" y2="12"/></svg>
-        </div>
-        <h3 data-translate-key="svcDashTitle">Predictive Analytics &amp; Dashboards</h3>
-        <p data-translate-key="svcDashDesc">Forecasting, anomaly detection, and lightweight web dashboards that surface the metrics your team should actually look at every day. Useful answers, not chart overload.</p>
-        <div class="service__tags">
-          <span class="service__tag">Forecasting</span>
-          <span class="service__tag">Analytics</span>
-          <span class="service__tag">Dashboards</span>
-        </div>
-        <a href="contact.html" class="service__link">See how <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
-      </article>
-
-      <!-- ── PHYSICAL AI ── -->
-      <div class="svc-category">
-        <span class="svc-category__label">Physical AI &amp; Intelligent Robotics</span>
-        <span class="svc-category__line"></span>
-      </div>
-
-      <article class="service">
-        <div class="service__icon service__icon--green">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M12 13v6"/><path d="M9 22h6"/><path d="M7 13l-2 3"/><path d="M17 13l2 3"/></svg>
-        </div>
-        <h3 data-translate-key="svcRobotTitle">Intelligent Robotics &amp; Edge AI</h3>
-        <p data-translate-key="svcRobotDesc">We bring ML off the cloud and onto devices: computer vision on edge hardware, sensor fusion, real-time inference, and robotic process integration for physical environments.</p>
-        <div class="service__tags">
-          <span class="service__tag">Edge inference</span>
-          <span class="service__tag">Computer vision</span>
-          <span class="service__tag">Sensors</span>
-        </div>
-        <a href="contact.html" class="service__link">Explore Physical AI <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
-      </article>
-
-      <article class="service">
-        <div class="service__icon service__icon--green">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
-        </div>
-        <h3 data-translate-key="svcAutoTitle">Industry &amp; ICT Automation</h3>
-        <p data-translate-key="svcAutoDesc">Automation workflows that connect physical systems with intelligent software: IoT integrations, automated quality inspection, process control, and AI-driven operational decisions.</p>
-        <div class="service__tags">
-          <span class="service__tag">IoT</span>
-          <span class="service__tag">Automation</span>
-          <span class="service__tag">Quality inspection</span>
-        </div>
-        <a href="contact.html" class="service__link">Talk automation <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
-      </article>
-
+    <div class="services__action">
+      <a href="contact.html" class="btn btn--primary">
+        <span data-service-i18n="contact">Discuss your IT needs</span>
+        <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+      </a>
     </div>
   </div>
 </section>
@@ -879,6 +780,100 @@ launcher.addEventListener('click', () => toggleChat());
 closeBtn.addEventListener('click', () => toggleChat(false));
 sendBtn.addEventListener('click', send);
 chatInput.addEventListener('keydown', e => { if (e.key === 'Enter'){ e.preventDefault(); send(); }});
+</script>
+<script>
+/* Translate the homepage services using the existing navigation language selector. */
+(() => {
+  const copy = {
+  "en": {
+    "title": "Our services",
+    "lead": "Reliable IT support, network infrastructure, cloud services and cybersecurity for your business.",
+    "contact": "Discuss your IT needs",
+    "itTitle": "IT Support & Managed IT Services",
+    "itDesc": "Practical support to keep your everyday IT running smoothly.",
+    "itItem1": "Remote and on-site IT support",
+    "itItem2": "Microsoft 365 and device management",
+    "itItem3": "User accounts and access management (IAM)",
+    "networkTitle": "Network Engineering & Infrastructure",
+    "networkDesc": "Reliable, well-connected networks for your offices and business sites.",
+    "networkItem1": "Network design and installation",
+    "networkItem2": "Wi-Fi, routers, switches and cabling",
+    "networkItem3": "Network site surveys and troubleshooting",
+    "cloudTitle": "Cloud Infrastructure & Management",
+    "cloudDesc": "Set up, manage and monitor cloud environments for your business.",
+    "cloudItem1": "Cloud setup and migration",
+    "cloudItem2": "Cloud administration and monitoring",
+    "cloudItem3": "Microsoft Azure and automation",
+    "securityTitle": "Cybersecurity & Network Security",
+    "securityDesc": "Help protect your systems, networks and business data.",
+    "securityItem1": "Firewalls and device protection",
+    "securityItem2": "Security monitoring and vulnerability assessments",
+    "securityItem3": "Security incident response support"
+  },
+  "fi": {
+    "title": "Palvelumme",
+    "lead": "Luotettava IT-tuki, verkkoratkaisut, pilvipalvelut ja tietoturva yrityksellesi.",
+    "contact": "Keskustele IT-tarpeistasi",
+    "itTitle": "IT-tuki ja ylläpitopalvelut",
+    "itDesc": "Apua päivittäisen IT-ympäristön sujuvaan toimintaan.",
+    "itItem1": "Etä- ja lähituki",
+    "itItem2": "Microsoft 365 ja laitehallinta",
+    "itItem3": "Käyttäjätunnusten ja käyttöoikeuksien hallinta (IAM)",
+    "networkTitle": "Verkkoratkaisut ja infrastruktuuri",
+    "networkDesc": "Luotettavat verkkoyhteydet toimitiloihin ja toimipisteisiin.",
+    "networkItem1": "Verkkojen suunnittelu ja asennus",
+    "networkItem2": "Wi-Fi, reitittimet, kytkimet ja kaapelointi",
+    "networkItem3": "Verkkokartoitukset ja vianmääritys",
+    "cloudTitle": "Pilvi-infrastruktuuri ja pilvipalvelut",
+    "cloudDesc": "Apua pilviympäristöjen käyttöönottoon, hallintaan ja valvontaan.",
+    "cloudItem1": "Pilvipalveluiden käyttöönotto ja siirrot",
+    "cloudItem2": "Pilvipalveluiden hallinta ja valvonta",
+    "cloudItem3": "Microsoft Azure ja automatisointi",
+    "securityTitle": "Kyberturvallisuus ja verkkoturva",
+    "securityDesc": "Autamme suojaamaan järjestelmiäsi, verkkojasi ja yrityksesi tietoja.",
+    "securityItem1": "Palomuurit ja laitteiden suojaus",
+    "securityItem2": "Tietoturvavalvonta ja haavoittuvuuskartoitukset",
+    "securityItem3": "Tuki tietoturvapoikkeamissa"
+  },
+  "sv": {
+    "title": "Våra tjänster",
+    "lead": "Tillförlitlig IT-support, nätverk, molntjänster och cybersäkerhet för ditt företag.",
+    "contact": "Diskutera dina IT-behov",
+    "itTitle": "IT-support och hanterade IT-tjänster",
+    "itDesc": "Praktisk support som får din dagliga IT att fungera smidigt.",
+    "itItem1": "IT-support på distans och på plats",
+    "itItem2": "Microsoft 365 och enhetshantering",
+    "itItem3": "Användarkonton och åtkomsthantering (IAM)",
+    "networkTitle": "Nätverk och infrastruktur",
+    "networkDesc": "Tillförlitliga nätverksanslutningar för dina kontor och verksamhetsplatser.",
+    "networkItem1": "Nätverksdesign och installation",
+    "networkItem2": "Wi-Fi, routrar, switchar och kablage",
+    "networkItem3": "Nätverkskartläggning och felsökning",
+    "cloudTitle": "Molninfrastruktur och molntjänster",
+    "cloudDesc": "Driftsätt, hantera och övervaka molnmiljöer för ditt företag.",
+    "cloudItem1": "Driftsättning och migrering till molnet",
+    "cloudItem2": "Molnadministration och övervakning",
+    "cloudItem3": "Microsoft Azure och automatisering",
+    "securityTitle": "Cybersäkerhet och nätverkssäkerhet",
+    "securityDesc": "Vi hjälper till att skydda dina system, nätverk och företagsdata.",
+    "securityItem1": "Brandväggar och enhetsskydd",
+    "securityItem2": "Säkerhetsövervakning och sårbarhetsbedömningar",
+    "securityItem3": "Stöd vid säkerhetsincidenter"
+  }
+};
+  const section = document.getElementById('services');
+  if (!section) return;
+  const previous = window.changeLanguage;
+  window.changeLanguage = function (lang) {
+    if (typeof previous === 'function') previous(lang);
+    const language = Object.prototype.hasOwnProperty.call(copy, lang) ? lang : 'en';
+    section.lang = language;
+    section.querySelectorAll('[data-service-i18n]').forEach(node => {
+      const value = copy[language][node.dataset.serviceI18n];
+      if (value) node.textContent = value;
+    });
+  };
+})();
 </script>
 <script src="site-nav.js" defer></script>
 </body>
