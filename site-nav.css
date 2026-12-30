@@ -36,3 +36,19 @@ html.mx-menu-open{overflow:hidden}
 }
 @media(max-width:330px){.mx-tagline{font-size:9px}.mx-name{font-size:16px}.mx-logo{width:36px;height:36px}.mx-nav-inner{padding-inline:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Narrow displays and short landscape viewports. */
+.mx-nav-inner{padding-inline:max(14px,env(safe-area-inset-left,0px)) max(14px,env(safe-area-inset-right,0px))}
+.mx-brand{flex-shrink:1}.mx-brand>span{min-width:0}.mx-tagline{white-space:normal;overflow-wrap:anywhere}
+.mx-links a,.mx-links .mx-contact{max-width:100%}
+@media(max-width:1024px){
+  .mx-links{max-height:calc(100vh - var(--mx-nav-height));max-height:calc(100dvh - var(--mx-nav-height));padding-bottom:max(20px,env(safe-area-inset-bottom,0px));}
+  .mx-links .mx-contact{white-space:normal;text-align:center}
+  .mx-language{min-height:44px;font-size:16px}
+  html:not(.mx-ready) .mx-nav{position:relative}
+  html:not(.mx-ready) .mx-nav-inner{height:auto;flex-wrap:wrap;padding-block:12px}
+  html:not(.mx-ready) .mx-menu-toggle,html:not(.mx-ready) .mx-drawer-heading{display:none}
+  html:not(.mx-ready) .mx-links{display:flex;position:static;width:100%;max-height:none;box-shadow:none;padding:0;gap:4px}
+}
+@media(max-width:330px){.mx-nav-inner{padding-inline:12px}.mx-tagline{font-size:9px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}}

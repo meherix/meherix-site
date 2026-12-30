@@ -24,3 +24,9 @@
 @media(max-width:900px){.mx-footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 22px}.mx-footer-bottom{justify-content:center;text-align:center}}
 @media(max-width:560px){.mx-footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px}.mx-footer-brand,.mx-footer-services{grid-column:1/-1}.mx-footer h2{font-size:19px}.mx-footer h3{margin-bottom:10px}.mx-footer .mx-footer-inner{padding-inline:20px}.mx-footer ul{gap:9px}.mx-footer-bottom{flex-direction:column;gap:8px}.mx-footer-legal{gap:8px}.mx-footer .mx-social-links{gap:6px}.mx-footer .mx-social-link{width:36px;height:36px}}
 @media(max-width:340px){.mx-footer .mx-footer-inner{padding-inline:15px}.mx-footer .mx-social-links{max-width:100px}}
+/* Maintain comfortable touch targets and allow longer translated labels to wrap. */
+.mx-footer-grid{overflow-wrap:anywhere}
+.mx-footer .mx-social-link{width:44px;height:44px}
+.mx-footer .mx-footer-inner{padding-bottom:max(24px,env(safe-area-inset-bottom,0px))}
+@media(max-width:560px){.mx-footer .mx-social-links{max-width:none;gap:8px}.mx-footer .mx-social-link{width:40px;height:40px}.mx-footer ul{gap:10px}}
+@media(max-width:360px){.mx-footer-grid{grid-template-columns:minmax(0,1fr)}.mx-footer-brand,.mx-footer-services{grid-column:auto}.mx-footer .mx-social-links{max-width:none}.mx-footer .mx-social-link{width:44px;height:44px}}
