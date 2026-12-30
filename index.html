@@ -140,70 +140,56 @@ section{padding:clamp(4rem,8vw,7rem) 0}
 @media (max-width:720px){.services__grid{grid-template-columns:1fr}}
 @media (max-width:420px){.service{grid-template-columns:40px minmax(0,1fr);gap:.8rem;padding:1.15rem}.service__icon{width:40px;height:40px;border-radius:9px}.service__icon svg{width:22px;height:22px}.services__action .btn{width:100%;justify-content:center}}
 
+/* HOMEPAGE — REMAINING SECTIONS */
+.homepage-bottom{padding:clamp(2.5rem,5vw,4.5rem) 0}
+.homepage-bottom h2,.homepage-bottom h3{font-family:var(--font-body);font-variation-settings:normal}
+.homepage-bottom h2{font-size:clamp(1.7rem,2.4vw + .65rem,2.5rem);font-weight:600;letter-spacing:-.035em;line-height:1.2;max-width:none;overflow-wrap:break-word}
+.homepage-bottom .section-head{margin-bottom:clamp(1.25rem,3vw,2rem)}
+.homepage-bottom .section-lead{font-size:1.02rem;line-height:1.55;margin-top:.65rem;max-width:65ch}
+.homepage-bottom .btn{min-height:48px;min-width:0;white-space:normal;text-align:center;border-radius:10px;line-height:1.35}
+.homepage-bottom .btn svg{flex:none}
+.homepage-bottom .btn:focus-visible,.faq__item summary:focus-visible{outline:2px solid #2563eb;outline-offset:3px}
+
 /* HOW WE WORK */
 .how{background:var(--bg)}
-.how__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;position:relative}
-.how__grid::before{content:'';position:absolute;top:42px;left:8%;right:8%;height:1px;background:repeating-linear-gradient(90deg,var(--line-strong) 0 6px,transparent 6px 12px);z-index:0}
-@media (max-width:820px){.how__grid{grid-template-columns:1fr}.how__grid::before{display:none}}
-.how__step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:2rem 1.75rem;position:relative;z-index:1;transition:transform .3s,border-color .3s,box-shadow .3s}
-.how__step:hover{transform:translateY(-4px);border-color:var(--line-strong);box-shadow:var(--shadow)}
-.how__num{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:10px;background:var(--ink);color:#fff;font-family:var(--font-mono);font-size:.82rem;font-weight:500;margin-bottom:1.25rem}
-.how__step h3{font-size:1.3rem;margin-bottom:.4rem}
-.how__time{font-family:var(--font-mono);font-size:.75rem;letter-spacing:.05em;color:var(--brand);font-weight:500;text-transform:uppercase;margin-bottom:1rem;display:block}
-.how__list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.5rem}
-.how__list li{font-size:.9rem;color:var(--muted);display:flex;gap:.5rem;align-items:flex-start;line-height:1.5}
-.how__list li::before{content:'';flex-shrink:0;margin-top:8px;width:14px;height:1px;background:var(--brand)}
+.how__grid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.how__step{display:grid;grid-template-columns:42px minmax(0,1fr);align-content:start;align-items:start;gap:.85rem;padding:1.25rem 1rem;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);min-width:0}
+.how__num{width:42px;height:42px;display:grid;place-items:center;background:var(--ink);color:#fff;font-size:.95rem;font-weight:600;font-variant-numeric:tabular-nums;border-radius:10px}
+.how__step h3{font-family:var(--font-body);font-variation-settings:normal;font-size:1.12rem;font-weight:600;line-height:1.35;letter-spacing:-.015em;margin:0 0 .4rem;overflow-wrap:break-word}
+.how__step p{color:var(--muted);font-size:.95rem;line-height:1.55;margin:0}
+@media (max-width:820px){.how__grid{grid-template-columns:1fr;gap:.75rem}.how__step{padding:1.1rem 1rem}}
 
-/* FIT */
-.fit{background:var(--bg-warm)}
-.fit__grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
-@media (max-width:760px){.fit__grid{grid-template-columns:1fr}}
-.fit__col{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:2rem 1.75rem}
-.fit__col h3{font-size:1.2rem;margin-bottom:.25rem;display:flex;align-items:center;gap:.5rem}
-.fit__col--yes h3{color:#0f766e}
-.fit__col--no h3{color:#9F1239}
-.fit__col h3 svg{width:20px;height:20px}
-.fit__col ul{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem}
-.fit__col li{font-size:.93rem;color:var(--ink-soft);display:flex;gap:.6rem;align-items:flex-start;line-height:1.5}
-.fit__col--yes li::before{content:'';flex-shrink:0;margin-top:7px;width:6px;height:6px;border-radius:50%;background:#0f766e}
-.fit__col--no li::before{content:'';flex-shrink:0;margin-top:9px;width:10px;height:1.5px;background:#9F1239}
+/* ABOUT MEHERIX */
+.about-panel{background:linear-gradient(125deg,#0b1528 0%,#142a43 100%);color:#fff}
+.about-panel__grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(1.5rem,5vw,4rem);align-items:center}
+.about-panel h2{color:#fff}
+.about-panel__copy p{color:#cbd5e1;font-size:1.02rem;line-height:1.6;margin:.85rem 0 1.25rem;max-width:60ch}
+.about-panel__points{list-style:none;padding:0;margin:0;display:grid;gap:1rem}
+.about-panel__points li{display:flex;align-items:center;gap:.75rem;color:#e2e8f0;font-weight:500;line-height:1.5;min-width:0}
+.about-panel__points svg{width:24px;height:24px;color:#7dd3fc;flex:none}
+.about-panel__points li span{overflow-wrap:break-word;min-width:0}
+.about-panel .btn:focus-visible{outline-color:#93c5fd}
+@media (max-width:720px){.about-panel__grid{grid-template-columns:1fr;gap:1.5rem}.about-panel__points{padding-top:1.25rem;border-top:1px solid rgba(203,213,225,.22);gap:.9rem}}
 
 /* FAQ */
 .faq{background:var(--bg)}
-.faq__list{display:grid;gap:.75rem;max-width:820px;margin:0 auto}
-.faq__item{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:border-color .2s,box-shadow .2s}
-.faq__item[open]{border-color:var(--line-strong);box-shadow:var(--shadow)}
-.faq__item summary{padding:1.25rem 1.5rem;font-family:var(--font-display);font-size:1.1rem;font-weight:500;color:var(--ink);cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:1rem;transition:color .2s}
+.faq .section-head{text-align:center}
+.faq__list{display:grid;gap:.65rem;max-width:820px;margin:0 auto}
+.faq__item{background:var(--surface);border:1px solid var(--line-strong);border-radius:12px}
+.faq__item summary{padding:1rem 1.2rem;font-family:var(--font-body);font-size:1rem;font-weight:600;line-height:1.45;color:var(--ink);cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.faq__item summary span{min-width:0;overflow-wrap:break-word}
 .faq__item summary::-webkit-details-marker{display:none}
 .faq__item summary:hover{color:var(--brand)}
-.faq__item summary::after{content:'';flex-shrink:0;width:18px;height:18px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23475569' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E");background-size:contain;transition:transform .25s}
-.faq__item[open] summary::after{transform:rotate(45deg)}
-.faq__body{padding:0 1.5rem 1.5rem;color:var(--muted);font-size:.95rem;line-height:1.6}
-.faq__body p + p{margin-top:.75rem}
+.faq__item summary::after{content:'+';font-size:1.4rem;font-weight:400;line-height:1;color:var(--brand);flex:none}
+.faq__item[open] summary::after{content:'−'}
+.faq__body{padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.95rem;line-height:1.6}
+@media (max-width:480px){.faq .section-head{text-align:left}.faq__item summary{padding:.95rem 1rem}.faq__body{padding:0 1rem 1rem}}
 
-/* ABOUT PANEL */
-.about-panel{background:var(--ink);color:#fff;position:relative;overflow:hidden}
-.about-panel::before{content:'';position:absolute;inset:0;background:radial-gradient(60% 50% at 80% 30%,rgba(8,145,178,.20),transparent 60%),radial-gradient(50% 50% at 10% 90%,rgba(30,64,175,.30),transparent 60%)}
-.about-panel__inner{position:relative;z-index:1}
-.about-panel h2{color:#fff}
-.about-panel__grid{display:grid;grid-template-columns:1.1fr 1fr;gap:4rem;align-items:center}
-@media (max-width:900px){.about-panel__grid{grid-template-columns:1fr}}
-.about-panel__copy p{color:rgba(255,255,255,.7);font-size:1.05rem;line-height:1.6;margin-bottom:1.25rem}
-.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
-.fact{padding:1.5rem;border-radius:var(--radius);background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);backdrop-filter:blur(10px)}
-.fact__icon{width:36px;height:36px;border-radius:10px;background:rgba(103,232,249,.12);color:#67E8F9;display:grid;place-items:center;margin-bottom:.75rem}
-.fact__icon svg{width:18px;height:18px}
-.fact__title{font-family:var(--font-display);font-size:1.1rem;font-weight:500;color:#fff;line-height:1.2;margin-bottom:.25rem}
-.fact__sub{font-size:.85rem;color:rgba(255,255,255,.6);line-height:1.4}
-
-/* CTA */
-.cta-section{padding:clamp(3rem,6vw,5rem) 0;background:var(--bg-warm)}
-.cta-card{background:linear-gradient(135deg,#FFFFFF 0%,#F8FAFC 100%);border:1px solid var(--line);border-radius:var(--radius-lg);padding:clamp(2rem,5vw,4rem);display:grid;grid-template-columns:1.5fr 1fr;gap:2rem;align-items:center;box-shadow:var(--shadow);position:relative;overflow:hidden}
-.cta-card::before{content:'';position:absolute;top:-50%;right:-10%;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(30,64,175,.08),transparent 70%);pointer-events:none}
-.cta-card h2{font-size:clamp(1.8rem,2vw + 1rem,2.5rem);max-width:18ch}
-.cta-card p{color:var(--muted);font-size:1.05rem;margin-top:.75rem;max-width:50ch}
-.cta-card__actions{display:flex;gap:.75rem;flex-wrap:wrap;justify-content:flex-end}
-@media (max-width:720px){.cta-card{grid-template-columns:1fr}.cta-card__actions{justify-content:flex-start}}
+/* CONTACT */
+.cta-section{background:var(--bg-warm)}
+.cta-card{text-align:center;background:var(--surface);border:1px solid var(--line-strong);border-radius:var(--radius);padding:clamp(1.5rem,4vw,3rem);max-width:930px;margin:auto}
+.cta-card p{color:var(--muted);font-size:1rem;line-height:1.6;margin:.75rem auto 1.3rem;max-width:60ch}
+@media(max-width:480px){.cta-card .btn{width:100%}}
 
 /* FOOTER */
 .footer{background:var(--ink);color:#fff;padding:clamp(3rem,6vw,5rem) 0 2rem;position:relative;overflow:hidden}
@@ -408,173 +394,88 @@ section{padding:clamp(4rem,8vw,7rem) 0}
 </section>
 
 <!-- HOW WE WORK -->
-<section class="how" id="how">
+<section class="how homepage-bottom" id="how" aria-labelledby="how-heading">
   <div class="container">
-    <div class="section-head reveal">
-      <div class="eyebrow" data-translate-key="howEyebrow">How we work</div>
-      <h2 class="section-title" data-translate-key="howTitle">Three steps. <em>No surprises.</em></h2>
-      <p class="section-lead" data-translate-key="howLead">Our process is short, honest, and respects your time. You&rsquo;ll know what we&rsquo;re building, when it lands, and what it costs — before week one.</p>
+    <div class="section-head">
+      <h2 class="section-title" id="how-heading" data-bottom-i18n="howTitle">How we work</h2>
+      <p class="section-lead" data-bottom-i18n="howLead">From understanding your needs to delivering and supporting your IT solutions.</p>
     </div>
-    <div class="how__grid reveal-stagger">
-      <article class="how__step">
-        <div class="how__num">01</div>
-        <span class="how__time">30-min call · free</span>
-        <h3>Discover</h3>
-        <p style="color:var(--muted);font-size:.95rem">A short conversation about your problem, what you have today, and what success looks like. If we&rsquo;re a fit, we send a one-page plan.</p>
-        <ul class="how__list">
-          <li>Understand the actual problem</li>
-          <li>Review existing data, infra &amp; tools</li>
-          <li>Agree on success metrics</li>
-        </ul>
-      </article>
-      <article class="how__step">
-        <div class="how__num">02</div>
-        <span class="how__time">4 – 8 weeks · fixed-fee</span>
-        <h3>Pilot</h3>
-        <p style="color:var(--muted);font-size:.95rem">A working prototype on your real data or environment, focused on one measurable outcome. You see weekly progress and own everything we build.</p>
-        <ul class="how__list">
-          <li>Real data / real environment</li>
-          <li>Weekly demos &amp; clear scope</li>
-          <li>Measurable result, or we tell you why not</li>
-        </ul>
-      </article>
-      <article class="how__step">
-        <div class="how__num">03</div>
-        <span class="how__time">Ongoing · monthly</span>
-        <h3>Production &amp; Support</h3>
-        <p style="color:var(--muted);font-size:.95rem">If the pilot works, we deploy properly — monitoring, maintenance, and a small ongoing retainer. For IT support, this is the steady-state partnership.</p>
-        <ul class="how__list">
-          <li>Deploy to your environment</li>
-          <li>Monitoring &amp; alerts</li>
-          <li>Ongoing IT &amp; ML support</li>
-        </ul>
-      </article>
-    </div>
+    <ol class="how__grid" role="list">
+      <li class="how__step">
+        <span class="how__num" aria-hidden="true">01</span>
+        <div>
+          <h3 data-bottom-i18n="step1Title">Consult &amp; Assess</h3>
+          <p data-bottom-i18n="step1Desc">Understand your business needs and review your existing IT environment.</p>
+        </div>
+      </li>
+      <li class="how__step">
+        <span class="how__num" aria-hidden="true">02</span>
+        <div>
+          <h3 data-bottom-i18n="step2Title">Plan &amp; Implement</h3>
+          <p data-bottom-i18n="step2Desc">Plan and deliver a solution based on your requirements.</p>
+        </div>
+      </li>
+      <li class="how__step">
+        <span class="how__num" aria-hidden="true">03</span>
+        <div>
+          <h3 data-bottom-i18n="step3Title">Maintain &amp; Support</h3>
+          <p data-bottom-i18n="step3Desc">Provide ongoing technical support and maintenance as agreed.</p>
+        </div>
+      </li>
+    </ol>
   </div>
 </section>
 
-<!-- FIT -->
-<section class="fit">
-  <div class="container">
-    <div class="section-head reveal">
-      <div class="eyebrow">Who this is for</div>
-      <h2 class="section-title">We&rsquo;re a great fit for <em>some</em> teams — and not for others.</h2>
-      <p class="section-lead">Honest filter so we don&rsquo;t waste each other&rsquo;s time.</p>
+<!-- ABOUT MEHERIX -->
+<section class="about-panel homepage-bottom" aria-labelledby="about-heading">
+  <div class="container about-panel__grid">
+    <div class="about-panel__copy">
+      <h2 class="section-title" id="about-heading" data-bottom-i18n="aboutTitle">About MEHErix</h2>
+      <p data-bottom-i18n="aboutDesc">MEHErix is a Finland-based IT services business focused on reliable infrastructure, networking, cloud solutions and cybersecurity.</p>
+      <a href="about.html" class="btn btn--light"><span data-bottom-i18n="aboutLink">About us</span><svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></a>
     </div>
-    <div class="fit__grid reveal-stagger">
-      <div class="fit__col fit__col--yes">
-        <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Right fit if you…</span></h3>
-        <ul>
-          <li>Need reliable IT support and want the same team to handle your AI ambitions.</li>
-          <li>Have data (even messy) and a real operational problem — quality control, IT support, or process automation.</li>
-          <li>Want to push AI into physical environments: edge devices, robotics, real-time inspection.</li>
-          <li>Care about EU/EEA hosting and GDPR alignment from day one.</li>
-        </ul>
-      </div>
-      <div class="fit__col fit__col--no">
-        <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Probably not if you…</span></h3>
-        <ul>
-          <li>Need a 100-person consulting bench for a multi-year transformation.</li>
-          <li>Want a polished slide deck with no working software at the end.</li>
-          <li>Are looking for the cheapest hourly rate, regardless of outcome.</li>
-          <li>Need an off-the-shelf SaaS with no custom work — buy that instead.</li>
-        </ul>
-      </div>
-    </div>
+    <ul class="about-panel__points" role="list">
+      <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span data-bottom-i18n="aboutLocation">Based in Finland</span></li>
+      <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg><span data-bottom-i18n="aboutSecurity">Security-focused approach</span></li>
+      <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14v-3a9 9 0 0 1 18 0v3M3 13v4a2 2 0 0 0 2 2h2v-6H3zm18 0v4a2 2 0 0 1-2 2h-2v-6h4zM17 19v1a1 1 0 0 1-1 1h-4"/></svg><span data-bottom-i18n="aboutPractical">Practical IT solutions</span></li>
+    </ul>
   </div>
 </section>
 
 <!-- FAQ -->
-<section class="faq" id="faq">
+<section class="faq homepage-bottom" id="faq" aria-labelledby="faq-heading">
   <div class="container">
-    <div class="section-head reveal" style="text-align:center">
-      <div class="eyebrow" style="justify-content:center">Frequently asked</div>
-      <h2 class="section-title" style="margin-inline:auto;text-align:center">Things people <em>actually</em> ask before working with us.</h2>
+    <div class="section-head">
+      <h2 class="section-title" id="faq-heading" data-bottom-i18n="faqTitle">Frequently asked questions</h2>
     </div>
-    <div class="faq__list reveal">
+    <div class="faq__list">
       <details class="faq__item">
-        <summary>Do you handle both IT support and AI — or is it two different teams?</summary>
-        <div class="faq__body"><p>One team. We cover IT infrastructure and helpdesk, data engineering, ML, and Physical AI. The benefit: when your IT support team spots a problem that could be solved with automation or ML, we don&rsquo;t need to hire a separate vendor — we just build it.</p></div>
+        <summary><span data-bottom-i18n="faq1Q">Do you provide remote and on-site IT support?</span></summary>
+        <div class="faq__body"><p data-bottom-i18n="faq1A">Support arrangements depend on your location and technical requirements.</p></div>
       </details>
       <details class="faq__item">
-        <summary>Where is our data hosted, and is this GDPR-aligned?</summary>
-        <div class="faq__body"><p>By default, in EU/EEA data centres with European cloud providers. Privacy-by-default in every system: minimal data collection, encryption in transit and at rest, role-based access, and clear data-processing agreements.</p></div>
+        <summary><span data-bottom-i18n="faq2Q">Can you work with our existing IT infrastructure?</span></summary>
+        <div class="faq__body"><p data-bottom-i18n="faq2A">We can review your existing systems and discuss suitable improvements.</p></div>
       </details>
       <details class="faq__item">
-        <summary>What kind of Physical AI projects can you handle?</summary>
-        <div class="faq__body"><p>Computer vision on edge hardware, sensor fusion, real-time inference for quality inspection, robotic process integration, and IoT-based automation workflows. If your project involves putting intelligence onto a device in a physical environment, that&rsquo;s our lane.</p></div>
+        <summary><span data-bottom-i18n="faq3Q">Do you provide ongoing IT maintenance?</span></summary>
+        <div class="faq__body"><p data-bottom-i18n="faq3A">Ongoing support and maintenance can be arranged according to your business needs.</p></div>
       </details>
       <details class="faq__item">
-        <summary>Do we need clean data before talking to you?</summary>
-        <div class="faq__body"><p>No. Most teams we work with have data scattered across spreadsheets, business systems, or apps. Part of our job in the pilot is to consolidate, clean, and structure what&rsquo;s needed. If the data isn&rsquo;t there at all, we&rsquo;ll tell you honestly before you spend money.</p></div>
-      </details>
-      <details class="faq__item">
-        <summary>What does an engagement cost?</summary>
-        <div class="faq__body"><p>IT support is monthly retainer, scoped to your team size. AI/ML pilots are fixed-fee, usually 4–8 weeks, scoped after the discovery call. Production support is a small monthly retainer. No surprise invoices.</p></div>
-      </details>
-      <details class="faq__item">
-        <summary>Who owns the code and the model?</summary>
-        <div class="faq__body"><p>You do. Custom code, models, and dashboards built for you are yours. We may reuse generic patterns and our internal tooling on future projects, but anything specific to your business is owned by you.</p></div>
+        <summary><span data-bottom-i18n="faq4Q">How much do your services cost?</span></summary>
+        <div class="faq__body"><p data-bottom-i18n="faq4A">Pricing depends on the scope, technical requirements and level of support. Contact us to discuss your project.</p></div>
       </details>
     </div>
   </div>
 </section>
 
-<!-- ABOUT PANEL -->
-<section class="about-panel">
-  <div class="container about-panel__inner">
-    <div class="about-panel__grid">
-      <div class="about-panel__copy reveal">
-        <div class="eyebrow" style="color:#67E8F9">About MEHErix</div>
-        <h2>A small studio with a <em style="color:#67E8F9">full-stack promise.</em></h2>
-        <p>We&rsquo;re a Helsinki-based AI, Data &amp; IT studio. We work with a small number of teams at a time, and we cover everything from keeping your laptops running to pushing ML models onto edge hardware. Our practice is to under-promise and over-deliver.</p>
-        <p>If your problem is a fit, we&rsquo;ll tell you. If it isn&rsquo;t, we&rsquo;ll point you somewhere better.</p>
-        <a href="contact.html" class="btn btn--light" style="margin-top:.75rem">
-          Start a conversation
-          <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
-        </a>
-      </div>
-      <div class="facts reveal-stagger">
-        <div class="fact">
-          <div class="fact__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
-          <div class="fact__title">Helsinki, Finland</div>
-          <div class="fact__sub">Nordic HQ. EU/EEA-hosted by default.</div>
-        </div>
-        <div class="fact">
-          <div class="fact__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
-          <div class="fact__title">GDPR by design</div>
-          <div class="fact__sub">Privacy-by-default in every system.</div>
-        </div>
-        <div class="fact">
-          <div class="fact__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M5.5 21a6.5 6.5 0 0 1 13 0"/></svg></div>
-          <div class="fact__title">Founder-led</div>
-          <div class="fact__sub">You talk to the people who build it.</div>
-        </div>
-        <div class="fact">
-          <div class="fact__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
-          <div class="fact__title">Full stack</div>
-          <div class="fact__sub">IT support → Data → ML → Physical AI.</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CTA -->
-<section class="cta-section">
+<!-- CONTACT -->
+<section class="cta-section homepage-bottom" aria-labelledby="cta-heading">
   <div class="container">
-    <div class="cta-card reveal">
-      <div>
-        <div class="eyebrow">Get started</div>
-        <h2>Have a problem worth solving? <em>Let&rsquo;s see if we can help.</em></h2>
-        <p>Tell us about it in a 30-minute call. If it&rsquo;s a fit, we&rsquo;ll send a one-page plan within a week. If it isn&rsquo;t, we&rsquo;ll say so — no pitch, no follow-up.</p>
-      </div>
-      <div class="cta-card__actions">
-        <a href="contact.html" class="btn btn--primary">
-          Book a 30-min call
-          <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
-        </a>
-      </div>
+    <div class="cta-card">
+      <h2 id="cta-heading" data-bottom-i18n="ctaTitle">Let's discuss your IT needs.</h2>
+      <p data-bottom-i18n="ctaDesc">Tell us about your requirements, and let's find the right solution for your business.</p>
+      <a href="contact.html" class="btn btn--primary"><span data-bottom-i18n="ctaLink">Contact us</span><svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></a>
     </div>
   </div>
 </section>
@@ -668,7 +569,7 @@ function toggleChat(open){
   const isOpen = widget.style.display === 'flex';
   widget.style.display = (open === true || (open === undefined && !isOpen)) ? 'flex' : 'none';
   if (widget.style.display === 'flex' && !greeted){
-    setTimeout(() => addMsg("Hei! Ask me about IT support, AI/ML services, Physical AI, or how to get started.", 'bot'), 350);
+    setTimeout(() => addMsg("Hello! Ask me about IT support, networking, cloud services, cybersecurity or how to get started.", 'bot'), 350);
     greeted = true;
   }
 }
@@ -680,18 +581,16 @@ function addMsg(text, who){
 }
 function botReply(t){
   const m = t.toLowerCase();
-  if (/(hi|hello|hei|moikka|hej)/.test(m)) return "Hi! How can I help — IT support, AI/ML, Physical AI, or contact?";
-  if (/(it support|helpdesk|infra|network|device|security|endpoint)/.test(m)) return "We provide L1/L2 IT helpdesk, network & cloud infrastructure, endpoint protection, MDM, and security audits. <a href='contact.html'>Get in touch →</a>";
-  if (/(physical ai|robot|edge|iot|sensor|automation|industry)/.test(m)) return "We do edge AI, computer vision on hardware, sensor fusion, robotic process integration, and IoT automation workflows. <a href='contact.html'>Let's discuss →</a>";
-  if (/(data|pipeline|etl|warehouse|analytics|dashboard)/.test(m)) return "Data engineering, ETL/ELT pipelines, data lakes, predictive analytics, and operational dashboards. <a href='contact.html'>Talk data →</a>";
-  if (/(ml|model|training|deploy|mlops)/.test(m)) return "Custom ML models end-to-end: problem framing, training, evaluation, deployment with monitoring and MLOps. <a href='contact.html'>Discuss a project →</a>";
-  if (/(service|palvelu)/.test(m)) return "We offer: <b>IT Support</b> (helpdesk, network, security), <b>Data & ML</b> (pipelines, models, dashboards), <b>Physical AI</b> (edge AI, robotics, automation).";
-
-  if (/(price|cost|pricing)/.test(m)) return "IT support: monthly retainer. AI/ML pilots: fixed-fee (4–8 weeks). Production: small monthly support. We scope after the discovery call.";
-
-  if (/(contact|email|reach)/.test(m)) return 'Use our <a href="contact.html">contact form</a> to get in touch.';
-  if (/(how|process|work)/.test(m)) return "Three steps: <b>Discover</b> (free 30-min call) → <b>Pilot</b> (4–8 weeks, fixed-fee) → <b>Production & Support</b> (monthly). <a href='#how'>See details →</a>";
-  return "Try: <b>IT support</b>, <b>data & ML</b>, <b>Physical AI</b>, <b>pricing</b>, <b>how we work</b>, or <b>contact</b>.";
+  if (/(price|cost|pricing|hinta|pris)/.test(m)) return "Pricing depends on the scope, technical requirements and level of support. <a href='contact.html'>Contact us</a> to discuss your project.";
+  if (/(contact|email|reach|yhteys|kontakt)/.test(m)) return 'Use our <a href="contact.html">contact form</a> to get in touch.';
+  if (/(how we work|process|steps|näin toimimme|hur arbetar)/.test(m)) return "Our process has three steps: <b>Consult &amp; Assess</b>, <b>Plan &amp; Implement</b>, and <b>Maintain &amp; Support</b>. <a href='#how'>See how we work</a>.";
+  if (/(cyber|security|firewall|vulnerab|incident|tietoturva|kyber|säkerhet)/.test(m)) return "We provide cybersecurity and network security services, including firewall and device protection, security monitoring and vulnerability assessments. <a href='contact.html'>Contact us</a>.";
+  if (/(cloud|azure|migration|pilvi|moln)/.test(m)) return "Cloud infrastructure and management services include cloud setup, migration, administration, monitoring and Microsoft Azure. <a href='contact.html'>Contact us</a>.";
+  if (/(network|wifi|wi-fi|switch|router|cablin|verkko|nätverk)/.test(m)) return "We help with network design, installation, Wi-Fi, routers, switches, cabling, site surveys and troubleshooting. <a href='contact.html'>Contact us</a>.";
+  if (/(it support|helpdesk|device|endpoint|microsoft 365|identity|access|iam|it-tuki|it-support)/.test(m)) return "Our IT services include remote and on-site support, Microsoft 365, device management and user access management. <a href='contact.html'>Contact us</a>.";
+  if (/(service|palvelu|tjänst)/.test(m)) return "Our four core services are IT Support &amp; Managed IT Services, Network Engineering &amp; Infrastructure, Cloud Infrastructure &amp; Management, and Cybersecurity &amp; Network Security. <a href='#services'>Explore services</a>.";
+  if (/^(hi|hello|hei|moikka|hej)[! .?]*$/.test(m.trim())) return "Hello! How can I help? Ask about IT support, networking, cloud services or cybersecurity.";
+  return "Ask me about IT support, networking, cloud services, cybersecurity, pricing or how we work. For other questions, <a href='contact.html'>contact us</a>.";
 }
 function send(){
   const t = chatInput.value.trim(); if (!t) return;
@@ -707,7 +606,7 @@ sendBtn.addEventListener('click', send);
 chatInput.addEventListener('keydown', e => { if (e.key === 'Enter'){ e.preventDefault(); send(); }});
 </script>
 <script>
-/* Translate the homepage hero and services using the existing navigation language selector. */
+/* Translate the homepage content using the existing navigation language selector. */
 (() => {
   const copy = {
   "en": {
@@ -824,6 +723,93 @@ chatInput.addEventListener('keydown', e => { if (e.key === 'Enter'){ e.preventDe
     "security": "Cybersäkerhet"
   }
 };
+  const bottomCopy = {
+  "en": {
+    "howTitle": "How we work",
+    "howLead": "From understanding your needs to delivering and supporting your IT solutions.",
+    "step1Title": "Consult & Assess",
+    "step1Desc": "Understand your business needs and review your existing IT environment.",
+    "step2Title": "Plan & Implement",
+    "step2Desc": "Plan and deliver a solution based on your requirements.",
+    "step3Title": "Maintain & Support",
+    "step3Desc": "Provide ongoing technical support and maintenance as agreed.",
+    "aboutTitle": "About MEHErix",
+    "aboutDesc": "MEHErix is a Finland-based IT services business focused on reliable infrastructure, networking, cloud solutions and cybersecurity.",
+    "aboutLocation": "Based in Finland",
+    "aboutSecurity": "Security-focused approach",
+    "aboutPractical": "Practical IT solutions",
+    "aboutLink": "About us",
+    "faqTitle": "Frequently asked questions",
+    "faq1Q": "Do you provide remote and on-site IT support?",
+    "faq1A": "Support arrangements depend on your location and technical requirements.",
+    "faq2Q": "Can you work with our existing IT infrastructure?",
+    "faq2A": "We can review your existing systems and discuss suitable improvements.",
+    "faq3Q": "Do you provide ongoing IT maintenance?",
+    "faq3A": "Ongoing support and maintenance can be arranged according to your business needs.",
+    "faq4Q": "How much do your services cost?",
+    "faq4A": "Pricing depends on the scope, technical requirements and level of support. Contact us to discuss your project.",
+    "ctaTitle": "Let's discuss your IT needs.",
+    "ctaDesc": "Tell us about your requirements, and let's find the right solution for your business.",
+    "ctaLink": "Contact us"
+  },
+  "fi": {
+    "howTitle": "Näin toimimme",
+    "howLead": "Tarpeidesi ymmärtämisestä IT-ratkaisujen toteutukseen ja tukeen.",
+    "step1Title": "Keskustele ja kartoita",
+    "step1Desc": "Kartoitamme yrityksesi tarpeet ja nykyisen IT-ympäristön.",
+    "step2Title": "Suunnittele ja toteuta",
+    "step2Desc": "Suunnittelemme ja toteutamme tarpeisiisi sopivan ratkaisun.",
+    "step3Title": "Ylläpidä ja tue",
+    "step3Desc": "Tarjoamme jatkuvaa teknistä tukea ja ylläpitoa sovitusti.",
+    "aboutTitle": "Tietoa MEHErixistä",
+    "aboutDesc": "MEHErix on Suomessa toimiva IT-palveluyritys, joka keskittyy luotettavaan infrastruktuuriin, verkkoratkaisuihin, pilvipalveluihin ja kyberturvallisuuteen.",
+    "aboutLocation": "Toimimme Suomessa",
+    "aboutSecurity": "Tietoturva keskiössä",
+    "aboutPractical": "Käytännönläheisiä IT-ratkaisuja",
+    "aboutLink": "Tietoa meistä",
+    "faqTitle": "Usein kysytyt kysymykset",
+    "faq1Q": "Tarjoatteko etä- ja lähitukea?",
+    "faq1A": "Tukipalvelut sovitaan sijaintisi ja teknisten vaatimustesi mukaan.",
+    "faq2Q": "Voitteko työskennellä nykyisen IT-infrastruktuurimme kanssa?",
+    "faq2A": "Voimme kartoittaa nykyiset järjestelmänne ja keskustella sopivista parannuksista.",
+    "faq3Q": "Tarjoatteko jatkuvaa IT-ylläpitoa?",
+    "faq3A": "Jatkuvasta tuesta ja ylläpidosta voidaan sopia yrityksenne tarpeiden mukaan.",
+    "faq4Q": "Mitä palvelunne maksavat?",
+    "faq4A": "Hinta riippuu työn laajuudesta, teknisistä vaatimuksista ja tuen tasosta. Ota yhteyttä, niin keskustelemme projektistasi.",
+    "ctaTitle": "Keskustellaan IT-tarpeistasi.",
+    "ctaDesc": "Kerro tarpeistasi, niin etsitään yrityksellesi sopiva ratkaisu.",
+    "ctaLink": "Ota yhteyttä"
+  },
+  "sv": {
+    "howTitle": "Så arbetar vi",
+    "howLead": "Från att förstå dina behov till att leverera och stödja dina IT-lösningar.",
+    "step1Title": "Diskutera och kartlägg",
+    "step1Desc": "Vi förstår ditt företags behov och går igenom din befintliga IT-miljö.",
+    "step2Title": "Planera och genomför",
+    "step2Desc": "Vi planerar och levererar en lösning utifrån dina behov.",
+    "step3Title": "Underhåll och support",
+    "step3Desc": "Vi erbjuder löpande teknisk support och underhåll enligt överenskommelse.",
+    "aboutTitle": "Om MEHErix",
+    "aboutDesc": "MEHErix är ett finländskt IT-tjänsteföretag med fokus på tillförlitlig infrastruktur, nätverk, molnlösningar och cybersäkerhet.",
+    "aboutLocation": "Baserat i Finland",
+    "aboutSecurity": "Säkerhetsfokuserat arbetssätt",
+    "aboutPractical": "Praktiska IT-lösningar",
+    "aboutLink": "Om oss",
+    "faqTitle": "Vanliga frågor",
+    "faq1Q": "Erbjuder ni IT-support på distans och på plats?",
+    "faq1A": "Supporten anpassas efter din plats och dina tekniska behov.",
+    "faq2Q": "Kan ni arbeta med vår befintliga IT-infrastruktur?",
+    "faq2A": "Vi kan gå igenom era befintliga system och diskutera lämpliga förbättringar.",
+    "faq3Q": "Erbjuder ni löpande IT-underhåll?",
+    "faq3A": "Löpande support och underhåll kan ordnas utifrån företagets behov.",
+    "faq4Q": "Vad kostar era tjänster?",
+    "faq4A": "Priset beror på omfattningen, de tekniska kraven och supportnivån. Kontakta oss för att diskutera ditt projekt.",
+    "ctaTitle": "Låt oss diskutera dina IT-behov.",
+    "ctaDesc": "Berätta om dina behov, så hittar vi en lämplig lösning för ditt företag.",
+    "ctaLink": "Kontakta oss"
+  }
+};
+  const bottomSections = document.querySelectorAll('.homepage-bottom');
   const section = document.getElementById('services');
   const hero = document.querySelector('.hero');
   const previous = window.changeLanguage;
@@ -837,6 +823,13 @@ chatInput.addEventListener('keydown', e => { if (e.key === 'Enter'){ e.preventDe
         if (value) node.textContent = value;
       });
     }
+    bottomSections.forEach(part => {
+      part.lang = language;
+      part.querySelectorAll('[data-bottom-i18n]').forEach(node => {
+        const value = bottomCopy[language][node.dataset.bottomI18n];
+        if (value) node.textContent = value;
+      });
+    });
     if (hero) {
       hero.lang = language;
       hero.querySelectorAll('[data-hero-i18n]').forEach(node => {
