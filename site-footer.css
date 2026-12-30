@@ -1,11 +1,11 @@
-/* Shared footer for MEHErix marketing and account pages. */
+/* Shared footer for all MEHErix website pages. */
 .mx-footer,.mx-footer *{box-sizing:border-box}
-.mx-footer{background:linear-gradient(155deg,#162c47 0%,#0e1a29 100%);color:#e2e8f0;font-family:'Inter Tight','Inter',system-ui,-apple-system,sans-serif;line-height:1.55;width:100%;margin-top:auto}
+.mx-footer{background:linear-gradient(155deg,#162c47 0%,#0e1a29 100%);color:#e2e8f0;font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;line-height:1.55;width:100%;margin-top:auto;flex-shrink:0}
 .mx-footer-inner{width:min(100%,1200px);margin:0 auto;padding:clamp(28px,5vw,52px) clamp(16px,4vw,32px) 24px}
 .mx-footer-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1.5fr) minmax(0,.65fr) minmax(0,.85fr);gap:clamp(18px,3vw,40px);padding-bottom:30px}
 .mx-footer-grid>*,.mx-footer-bottom>*{min-width:0}
 .mx-footer-grid>section{margin:0;padding:0;background:none;border:0}
-.mx-footer h2,.mx-footer h3{font-family:inherit;letter-spacing:-.015em;font-weight:650;line-height:1.25;color:#fff;margin:0 0 14px;font-size:16px}
+.mx-footer h2,.mx-footer h3{font-family:inherit;font-variation-settings:normal;letter-spacing:-.015em;font-weight:650;line-height:1.25;color:#fff;margin:0 0 14px;font-size:16px}
 .mx-footer h2{font-size:19px}
 .mx-footer p{margin:0;font-size:14px;color:#c6d3e3;line-height:1.6}
 .mx-footer .mx-footer-location{margin-top:8px}
@@ -21,8 +21,6 @@
 .mx-footer-bottom{padding-top:20px;border-top:1px solid #3b4c60;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
 .mx-footer-bottom p,.mx-footer-bottom a,.mx-footer-bottom span{font-size:13px;color:#c6d3e3}
 .mx-footer-legal{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap}
-.mx-footer-compact .mx-footer-inner{padding-top:20px}
-.mx-footer-compact .mx-footer-bottom{padding-top:0;border:0}
 @media(max-width:900px){.mx-footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 22px}.mx-footer-bottom{justify-content:center;text-align:center}}
 @media(max-width:560px){.mx-footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px}.mx-footer-brand,.mx-footer-services{grid-column:1/-1}.mx-footer h2{font-size:19px}.mx-footer h3{margin-bottom:10px}.mx-footer .mx-footer-inner{padding-inline:20px}.mx-footer ul{gap:9px}.mx-footer-bottom{flex-direction:column;gap:8px}.mx-footer-legal{gap:8px}.mx-footer .mx-social-links{gap:6px}.mx-footer .mx-social-link{width:36px;height:36px}}
 @media(max-width:340px){.mx-footer .mx-footer-inner{padding-inline:15px}.mx-footer .mx-social-links{max-width:100px}}
