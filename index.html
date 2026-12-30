@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>MEHErix — Insight Shines Through</title>
 
-<meta name="description" content="MEHErix is a Finland-based AI, Data & IT studio. We deliver IT support, data engineering, AI/ML systems, and Physical AI — from discovery to production, GDPR-aligned." />
+<meta name="description" content="MEHErix provides professional IT support, network engineering, cloud infrastructure and cybersecurity services for businesses in Finland." />
 <meta name="theme-color" content="#0B1220" />
 <link rel="icon" href="logo2.png" />
 
 <meta property="og:title" content="MEHErix — Insight Shines Through" />
-<meta property="og:description" content="AI, Data & IT services from Helsinki. IT support, ML systems, Physical AI — built for real outcomes." />
+<meta property="og:description" content="Reliable IT. Secure Infrastructure. IT support, networking, cloud services and cybersecurity in Finland." />
 <meta property="og:type" content="website" />
 <meta property="og:image" content="/og-cover.png" />
 <meta property="og:url" content="https://meherix.com/" />
@@ -93,49 +93,24 @@ p{margin:0}
 .btn:hover .arrow{transform:translateX(3px)}
 
 /* HERO */
-.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--night) 0%,var(--night-2) 100%);color:#fff;padding-top:calc(68px + 4rem);padding-bottom:6rem}
-.hero::before{content:'';position:absolute;inset:0;z-index:0;background:radial-gradient(60% 50% at 15% 20%,rgba(30,64,175,.40),transparent 60%),radial-gradient(50% 60% at 85% 30%,rgba(8,145,178,.30),transparent 60%),radial-gradient(40% 50% at 50% 110%,rgba(220,38,38,.18),transparent 60%);filter:blur(20px);animation:meshShift 18s ease-in-out infinite alternate}
-.hero::after{content:'';position:absolute;inset:0;z-index:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:48px 48px;mask-image:radial-gradient(ellipse 80% 60% at 50% 40%,#000 20%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse 80% 60% at 50% 40%,#000 20%,transparent 75%)}
-@keyframes meshShift{0%{transform:translate(0,0) scale(1)}100%{transform:translate(-3%,2%) scale(1.05)}}
-.hero__inner{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,4vw,4rem);align-items:center}
-.hero__badge{display:inline-flex;align-items:center;gap:.5rem;padding:.4rem .85rem;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);color:rgba(255,255,255,.92);font-size:.78rem;font-weight:500;letter-spacing:.04em;margin-bottom:1.5rem;backdrop-filter:blur(10px)}
-.hero__badge .dot{width:6px;height:6px;border-radius:50%;background:#22D3EE;box-shadow:0 0 0 4px rgba(34,211,238,.18);animation:pulse 2s infinite}
-@keyframes pulse{50%{opacity:.55}}
-.hero__title{color:#fff;max-width:20ch}
-.hero__title em{font-style:italic;font-weight:400;background:linear-gradient(120deg,#93C5FD 0%,#67E8F9 50%,#FCA5A5 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero__sub{margin-top:1.25rem;font-size:clamp(1rem,.4vw + .9rem,1.15rem);color:rgba(255,255,255,.72);max-width:54ch;line-height:1.55}
-.hero__cta{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:2.25rem}
-.hero__chips{margin-top:2.5rem;display:flex;flex-wrap:wrap;gap:.5rem}
-.hero__chip{display:inline-flex;align-items:center;gap:.4rem;padding:.35rem .75rem;border-radius:999px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.10);font-size:.78rem;color:rgba(255,255,255,.75)}
-.hero__chip svg{width:12px;height:12px;color:#67E8F9}
-
-/* Hero visual — service capability cards */
-.hero__visual{position:relative;height:100%;min-height:440px}
-.p-card{position:absolute;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:18px;backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);padding:1.1rem 1.2rem;box-shadow:0 20px 50px rgba(0,0,0,.4);overflow:hidden}
-.p-card__head{display:flex;align-items:center;justify-content:space-between;margin-bottom:.65rem}
-.p-card__tag{font-family:var(--font-mono);font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;padding:.2rem .55rem;border-radius:999px;background:rgba(255,255,255,.08);color:rgba(255,255,255,.72)}
-.p-card__tag--b2b{color:#67E8F9;background:rgba(103,232,249,.12)}
-.p-card__tag--b2c{color:#FCA5A5;background:rgba(252,165,165,.12)}
-.p-card__tag--it{color:#A78BFA;background:rgba(167,139,250,.12)}
-.p-card__tag--ai{color:#34D399;background:rgba(52,211,153,.12)}
-.p-card__icon{width:30px;height:30px;border-radius:8px;background:rgba(255,255,255,.08);display:grid;place-items:center}
-.p-card__icon svg{width:16px;height:16px;color:rgba(255,255,255,.85)}
-.p-card__name{font-family:var(--font-display);font-size:1.35rem;font-weight:500;color:#fff;line-height:1;letter-spacing:-0.01em}
-.p-card__desc{margin-top:.4rem;font-size:.78rem;color:rgba(255,255,255,.6);line-height:1.4}
-.p-card--a{top:0;left:0;width:62%;animation:floatA 8s ease-in-out infinite alternate}
-.p-card--b{top:34%;right:0;width:58%;animation:floatB 9s ease-in-out infinite alternate}
-.p-card--c{bottom:0;left:8%;width:60%;animation:floatA 10s ease-in-out infinite alternate-reverse}
-@keyframes floatA{from{transform:translateY(0)}to{transform:translateY(-8px)}}
-@keyframes floatB{from{transform:translateY(-5px)}to{transform:translateY(7px)}}
-@media (max-width:920px){.hero__inner{grid-template-columns:1fr}.hero__visual{min-height:380px;margin-top:2rem;max-width:480px;margin-inline:auto}}
-@media (max-width:560px){.hero{padding-bottom:4rem}.hero__visual{min-height:340px}.p-card--a{left:0;width:70%}.p-card--b{right:0;width:68%}.p-card--c{left:5%;width:72%}}
-
-/* FOCUS STRIP */
-.focus{padding:2rem 0;border-bottom:1px solid var(--line);background:var(--bg)}
-.focus__inner{display:flex;align-items:center;justify-content:center;gap:2rem;flex-wrap:wrap}
-.focus__items{display:flex;gap:2rem;flex-wrap:wrap;align-items:center;justify-content:center;font-size:.88rem;font-weight:600;color:var(--ink-soft)}
-.focus__items span{display:inline-flex;align-items:center;gap:.5rem;opacity:.8}
-.focus__items svg{width:14px;height:14px;color:var(--brand)}
+.hero{background:linear-gradient(125deg,#0b1528 0%,#142a43 100%);color:#fff;padding-top:calc(var(--mx-nav-height,68px) + clamp(2.5rem,6vw,5.75rem));padding-bottom:clamp(2rem,4vw,3.75rem)}
+.hero__inner{display:block;min-width:0}
+.hero__copy{max-width:860px}
+.hero__location{color:#b6c8dc;font-size:.92rem;font-weight:500;line-height:1.5;margin:0 0 1.15rem}
+.hero__title{font-family:var(--font-body);font-size:clamp(2rem,4.6vw + .65rem,4.5rem);font-weight:600;line-height:1.1;letter-spacing:-.045em;font-variation-settings:normal;color:#fff;margin:0;overflow-wrap:break-word}
+.hero__title span{display:block}
+.hero__sub{margin-top:1.25rem;font-size:clamp(1rem,.45vw + .9rem,1.15rem);color:#cbd5e1;max-width:59ch;line-height:1.6}
+.hero__cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
+.hero__cta .btn{min-height:48px;min-width:0;border-radius:10px;padding:.85rem 1.3rem;white-space:normal;text-align:center;line-height:1.35;font-size:.95rem}
+.hero__cta .btn svg{flex-shrink:0}
+.hero__cta .btn--outline-light{border-color:#61758c}
+.hero__cta .btn:focus-visible{outline:2px solid #93c5fd;outline-offset:4px}
+.hero__services{list-style:none;padding:1.5rem 0 0;margin:clamp(2rem,4vw,3rem) 0 0;border-top:1px solid rgba(203,213,225,.22);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem 1.6rem}
+.hero__services li{display:flex;align-items:center;gap:.65rem;color:#e2e8f0;font-size:.95rem;font-weight:500;line-height:1.4;min-width:0}
+.hero__services li span{min-width:0;overflow-wrap:break-word}
+.hero__services svg{width:24px;height:24px;color:#7dd3fc;flex:none}
+@media (max-width:720px){.hero__services{grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.hero__title{letter-spacing:-.035em}}
+@media (max-width:480px){.hero{padding-top:calc(var(--mx-nav-height,68px) + 2.25rem);padding-bottom:2rem}.hero__location{margin-bottom:1rem}.hero__title{font-size:clamp(2rem,7.3vw,2.4rem)}.hero__sub{margin-top:1rem}.hero__cta{display:grid;grid-template-columns:1fr;margin-top:1.5rem;gap:.65rem}.hero__cta .btn{width:100%}.hero__services{margin-top:1.75rem;padding-top:1.25rem;gap:1rem .7rem}.hero__services li{font-size:.87rem;gap:.5rem}.hero__services svg{width:20px;height:20px}}
 
 /* SECTIONS */
 section{padding:clamp(4rem,8vw,7rem) 0}
@@ -338,80 +313,30 @@ section{padding:clamp(4rem,8vw,7rem) 0}
 </nav>
 
 <!-- HERO -->
-<header class="hero">
+<header class="hero" aria-labelledby="hero-heading">
   <div class="container hero__inner">
-    <div class="reveal">
-      <div class="hero__badge">
-        <span class="dot"></span>
-        <span data-translate-key="heroBadge">AI, Data &amp; IT studio · Helsinki, Finland</span>
-      </div>
-      <h1 class="hero__title" data-translate-key="heroHeadline">
-        IT support, <em>AI systems</em>, and Physical AI — from one team.
-      </h1>
-      <p class="hero__sub" data-translate-key="heroSub">
-        We&rsquo;re a Finland-based studio that covers the full stack: IT support &amp; infrastructure, data engineering, production ML, and Physical AI — designed, shipped, and maintained with you. GDPR-aligned from day one.
-      </p>
+    <div class="hero__copy">
+      <p class="hero__location" data-hero-i18n="location">Vantaa, Finland</p>
+      <h1 class="hero__title" id="hero-heading"><span data-hero-i18n="headline1">Reliable IT.</span> <span data-hero-i18n="headline2">Secure Infrastructure.</span></h1>
+      <p class="hero__sub" data-hero-i18n="intro">Professional IT support, network engineering, cloud infrastructure and cybersecurity services for businesses.</p>
       <div class="hero__cta">
-        <a href="contact.html" class="btn btn--light" data-translate-key="heroCtaPrimary">
-          Book a 30-min call
-          <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        <a href="contact.html" class="btn btn--light"><span data-hero-i18n="contact">Contact us</span>
+          <svg aria-hidden="true" focusable="false" class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
         </a>
-        <a href="#services" class="btn btn--outline-light" data-translate-key="heroCtaSecondary">Explore services</a>
-      </div>
-      <div class="hero__chips">
-        <span class="hero__chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>IT Support</span>
-        <span class="hero__chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Data &amp; ML</span>
-        <span class="hero__chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Physical AI</span>
-        <span class="hero__chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>EU/EEA · GDPR</span>
-        <span class="hero__chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Founder-led</span>
+        <a href="#services" class="btn btn--outline-light"><span data-hero-i18n="explore">Explore services</span></a>
       </div>
     </div>
 
-    <!-- Hero visual — capability cards -->
-    <div class="hero__visual reveal" aria-hidden="true">
-      <div class="p-card p-card--a">
-        <div class="p-card__head">
-          <div class="p-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
-          <span class="p-card__tag p-card__tag--it">IT Support</span>
-        </div>
-        <div class="p-card__name">Infrastructure</div>
-        <div class="p-card__desc">Helpdesk, networks, devices &amp; cloud.</div>
-      </div>
-      <div class="p-card p-card--b">
-        <div class="p-card__head">
-          <div class="p-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
-          <span class="p-card__tag p-card__tag--b2b">Data &amp; ML</span>
-        </div>
-        <div class="p-card__name">AI Systems</div>
-        <div class="p-card__desc">Pipelines, models &amp; production ML.</div>
-      </div>
-      <div class="p-card p-card--c">
-        <div class="p-card__head">
-          <div class="p-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M12 13v6"/><path d="M9 22h6"/><path d="M7 13l-2 3"/><path d="M17 13l2 3"/></svg></div>
-          <span class="p-card__tag p-card__tag--ai">Physical AI</span>
-        </div>
-        <div class="p-card__name">Embodied AI</div>
-        <div class="p-card__desc">Robotics, edge AI &amp; intelligent hardware.</div>
-      </div>
-    </div>
+    <ul class="hero__services">
+      <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg><span data-hero-i18n="it">IT Support</span></li>
+      <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/><path d="M12 8v4M5 16v-4h14v4"/></svg><span data-hero-i18n="network">Networking</span></li>
+      <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a5 5 0 1 1 .8-9.94A6.5 6.5 0 0 1 20.5 10 4 4 0 0 1 19 18Z"/></svg><span data-hero-i18n="cloud">Cloud Services</span></li>
+      <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg><span data-hero-i18n="security">Cybersecurity</span></li>
+    </ul>
   </div>
 </header>
 
-<!-- FOCUS STRIP -->
-<section class="focus" style="padding:2rem 0">
-  <div class="container focus__inner">
-    <div class="focus__items">
-      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>IT Infrastructure</span>
-      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Data Engineering</span>
-      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Machine Learning</span>
-      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Physical AI</span>
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================
-     SERVICES — expanded with IT Support, Data/AI/ML, Physical AI
-     ============================================================ -->
+<!-- SERVICES -->
 <section class="services" id="services" aria-labelledby="services-heading">
   <div class="container">
     <div class="section-head">
@@ -782,7 +707,7 @@ sendBtn.addEventListener('click', send);
 chatInput.addEventListener('keydown', e => { if (e.key === 'Enter'){ e.preventDefault(); send(); }});
 </script>
 <script>
-/* Translate the homepage services using the existing navigation language selector. */
+/* Translate the homepage hero and services using the existing navigation language selector. */
 (() => {
   const copy = {
   "en": {
@@ -861,17 +786,64 @@ chatInput.addEventListener('keydown', e => { if (e.key === 'Enter'){ e.preventDe
     "securityItem3": "Stöd vid säkerhetsincidenter"
   }
 };
+  const heroCopy = {
+  "en": {
+    "location": "Vantaa, Finland",
+    "headline1": "Reliable IT.",
+    "headline2": "Secure Infrastructure.",
+    "intro": "Professional IT support, network engineering, cloud infrastructure and cybersecurity services for businesses.",
+    "contact": "Contact us",
+    "explore": "Explore services",
+    "it": "IT Support",
+    "network": "Networking",
+    "cloud": "Cloud Services",
+    "security": "Cybersecurity"
+  },
+  "fi": {
+    "location": "Vantaa, Suomi",
+    "headline1": "Luotettavaa IT:tä.",
+    "headline2": "Turvallista infrastruktuuria.",
+    "intro": "Ammattitaitoista IT-tukea, verkkoratkaisuja, pilvi-infrastruktuuria ja kyberturvallisuuspalveluja yrityksille.",
+    "contact": "Ota yhteyttä",
+    "explore": "Tutustu palveluihin",
+    "it": "IT-tuki",
+    "network": "Verkkoratkaisut",
+    "cloud": "Pilvipalvelut",
+    "security": "Kyberturvallisuus"
+  },
+  "sv": {
+    "location": "Vanda, Finland",
+    "headline1": "Tillförlitlig IT.",
+    "headline2": "Säker infrastruktur.",
+    "intro": "Professionell IT-support, nätverkslösningar, molninfrastruktur och cybersäkerhetstjänster för företag.",
+    "contact": "Kontakta oss",
+    "explore": "Utforska tjänsterna",
+    "it": "IT-support",
+    "network": "Nätverk",
+    "cloud": "Molntjänster",
+    "security": "Cybersäkerhet"
+  }
+};
   const section = document.getElementById('services');
-  if (!section) return;
+  const hero = document.querySelector('.hero');
   const previous = window.changeLanguage;
   window.changeLanguage = function (lang) {
     if (typeof previous === 'function') previous(lang);
     const language = Object.prototype.hasOwnProperty.call(copy, lang) ? lang : 'en';
-    section.lang = language;
-    section.querySelectorAll('[data-service-i18n]').forEach(node => {
-      const value = copy[language][node.dataset.serviceI18n];
-      if (value) node.textContent = value;
-    });
+    if (section) {
+      section.lang = language;
+      section.querySelectorAll('[data-service-i18n]').forEach(node => {
+        const value = copy[language][node.dataset.serviceI18n];
+        if (value) node.textContent = value;
+      });
+    }
+    if (hero) {
+      hero.lang = language;
+      hero.querySelectorAll('[data-hero-i18n]').forEach(node => {
+        const value = heroCopy[language][node.dataset.heroI18n];
+        if (value) node.textContent = value;
+      });
+    }
   };
 })();
 </script>
